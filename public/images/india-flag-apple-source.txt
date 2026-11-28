@@ -1,0 +1,3 @@
+Apple India flag emoji artwork, distributed through iamcal/emoji-data:
+https://raw.githubusercontent.com/iamcal/emoji-data/master/img-apple-160/1f1ee-1f1f3.png
+Artwork belongs to Apple; the emoji-data repository license does not grant rights to vendor artwork.

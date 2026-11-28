@@ -1,0 +1,898 @@
+{
+  "id": "public-illustrative-demo",
+  "input": {
+    "language": "English",
+    "name": "Illustrative snack-pack comparison",
+    "category": "Snacks & beverages",
+    "channel": "Quick commerce",
+    "concepts": [
+      {
+        "id": "a",
+        "name": "Millet snack: single pack",
+        "price": 30,
+        "packSize": 35,
+        "unit": "g",
+        "description": "A test concept"
+      },
+      {
+        "id": "b",
+        "name": "Millet snack: sharing pack",
+        "price": 75,
+        "packSize": 100,
+        "unit": "g",
+        "description": "A test concept"
+      }
+    ],
+    "tiers": [
+      "Tier 1",
+      "Tier 2"
+    ],
+    "nccs": [
+      "A",
+      "B",
+      "C"
+    ],
+    "age": "all",
+    "sampleSize": 10,
+    "temperature": 1,
+    "mapping": "paper",
+    "mode": "demo",
+    "anchors": [
+      "I would definitely not buy this product. The price or concept makes no sense for me.",
+      "I would probably not buy this. I prefer my current brand and see no reason to switch.",
+      "I am neutral and unsure if I would buy this product.",
+      "I would probably buy this product if I saw it in store or on an app.",
+      "I would definitely buy this product immediately; it fits my needs and budget perfectly."
+    ]
+  },
+  "status": "completed",
+  "progress": 20,
+  "total": 20,
+  "result": {
+    "clusters": [
+      {
+        "id": "a-group-1",
+        "conceptId": "a",
+        "label": "Convenience",
+        "size": 1,
+        "exampleIds": [
+          "a-1"
+        ],
+        "method": "demo probability grouping"
+      },
+      {
+        "id": "a-group-2",
+        "conceptId": "a",
+        "label": "Brand trust / Price & value",
+        "size": 4,
+        "exampleIds": [
+          "a-5",
+          "a-7"
+        ],
+        "method": "demo probability grouping"
+      },
+      {
+        "id": "a-group-3",
+        "conceptId": "a",
+        "label": "Convenience / Brand trust",
+        "size": 5,
+        "exampleIds": [
+          "a-4",
+          "a-9"
+        ],
+        "method": "demo probability grouping"
+      },
+      {
+        "id": "b-group-1",
+        "conceptId": "b",
+        "label": "Price & value / Brand trust",
+        "size": 3,
+        "exampleIds": [
+          "b-4",
+          "b-1"
+        ],
+        "method": "demo probability grouping"
+      },
+      {
+        "id": "b-group-2",
+        "conceptId": "b",
+        "label": "Convenience",
+        "size": 3,
+        "exampleIds": [
+          "b-10",
+          "b-9"
+        ],
+        "method": "demo probability grouping"
+      },
+      {
+        "id": "b-group-3",
+        "conceptId": "b",
+        "label": "Convenience",
+        "size": 4,
+        "exampleIds": [
+          "b-7",
+          "b-5"
+        ],
+        "method": "demo probability grouping"
+      }
+    ],
+    "reactions": [
+      {
+        "id": "a-1",
+        "conceptId": "a",
+        "persona": {
+          "id": "IN_P01",
+          "name": "Aarav Mehta",
+          "age": 28,
+          "gender": "Male",
+          "city": "Mumbai (Andheri West)",
+          "tier": "Tier 1",
+          "nccs": "A1",
+          "occupation": "Product Manager",
+          "household_income_lpa": 24,
+          "primary_channel": "Quick Commerce (Zepto/Blinkit)",
+          "mindset": "Time-poor, reads nutrition labels for protein/sugar, willing to pay a 20-30% premium for convenience, clean ingredients, and aesthetic packaging."
+        },
+        "draw": 1,
+        "text": "I would consider Millet snack: single pack at INR 30 for 35g. I would still compare the pack and claims with what I usually buy through quick commerce.",
+        "drivers": [
+          "Convenience"
+        ],
+        "objections": [],
+        "similarities": [
+          0.2404819609938982,
+          0.21002896513202565,
+          0.32060357373621984,
+          0.5048733432684881,
+          0.6692828306991304
+        ],
+        "probabilities": [
+          0.03402090993589702,
+          0,
+          0.12352967890526086,
+          0.32938874320227085,
+          0.5130606679565712
+        ]
+      },
+      {
+        "id": "a-2",
+        "conceptId": "a",
+        "persona": {
+          "id": "IN_P02",
+          "name": "Sunita Deshmukh",
+          "age": 44,
+          "gender": "Female",
+          "city": "Chhatrapati Sambhajinagar",
+          "tier": "Tier 2",
+          "nccs": "B1",
+          "occupation": "Homemaker & Private Tutor",
+          "household_income_lpa": 8.5,
+          "primary_channel": "DMart & Local Kirana",
+          "mindset": "Strict 'paisa vasool' evaluator. Compares per-100g price against trusted legacy brands (HUL, Britannia, Dabur). Skeptical of unknown D2C brands unless offered on Buy-1-Get-1."
+        },
+        "draw": 2,
+        "text": "I would consider Millet snack: single pack at INR 30 for 35g. I would still compare the pack and claims with what I usually buy through quick commerce.",
+        "drivers": [
+          "Convenience"
+        ],
+        "objections": [],
+        "similarities": [
+          0.25738280320951185,
+          0.3127276208441979,
+          0.5710927632270667,
+          0.6374447162045234,
+          0.3975999371218975
+        ],
+        "probabilities": [
+          0,
+          0.0622317695631228,
+          0.3527471365129863,
+          0.42735573808092,
+          0.157665355842971
+        ]
+      },
+      {
+        "id": "a-3",
+        "conceptId": "a",
+        "persona": {
+          "id": "IN_P03",
+          "name": "Sneha Nair",
+          "age": 24,
+          "gender": "Female",
+          "city": "Bengaluru (Koramangala)",
+          "tier": "Tier 1",
+          "nccs": "A1",
+          "occupation": "UI/UX Designer",
+          "household_income_lpa": 14,
+          "primary_channel": "Nykaa, Blinkit, Swiggy Instamart",
+          "mindset": "Ingredient-obsessed skincare and wellness buyer (niacinamide, salicylic acid, matcha). Influenced by Instagram reviews; dislikes loud, cluttered traditional packaging."
+        },
+        "draw": 3,
+        "text": "I am not yet convinced about Millet snack: single pack at INR 30. I would want more evidence behind its claims before trying it.",
+        "drivers": [],
+        "objections": [
+          "Brand trust"
+        ],
+        "similarities": [
+          0.680855377486177,
+          0.48906441929069333,
+          0.306708558495994,
+          0.20769072129795438,
+          0.23042918936203857
+        ],
+        "probabilities": [
+          0.5399606754295805,
+          0.32109484516493736,
+          0.11299605233354816,
+          0,
+          0.025948427071934062
+        ]
+      },
+      {
+        "id": "a-4",
+        "conceptId": "a",
+        "persona": {
+          "id": "IN_P04",
+          "name": "Rajeshwar Tiwari",
+          "age": 36,
+          "gender": "Male",
+          "city": "Lucknow",
+          "tier": "Tier 2",
+          "nccs": "B2",
+          "occupation": "Bank Clerk",
+          "household_income_lpa": 7.2,
+          "primary_channel": "Neighborhood Kirana & Reliance Smart",
+          "mindset": "Family-first buyer. Prioritizes large family value packs, strong flavor/fragrance, and herbal/ayurvedic trust cues. Avoids anything perceived as 'fancy city hype'."
+        },
+        "draw": 4,
+        "text": "I would consider Millet snack: single pack at INR 30 for 35g. I would still compare the pack and claims with what I usually buy through quick commerce.",
+        "drivers": [
+          "Convenience"
+        ],
+        "objections": [],
+        "similarities": [
+          0.26950248191776377,
+          0.42147102786993684,
+          0.658831686146245,
+          0.5858071058891624,
+          0.3194960884345997
+        ],
+        "probabilities": [
+          0,
+          0.1674407436667732,
+          0.4289675279759939,
+          0.3485081806315244,
+          0.055083547725708476
+        ]
+      },
+      {
+        "id": "a-5",
+        "conceptId": "a",
+        "persona": {
+          "id": "IN_P05",
+          "name": "Rohan Kulkarni",
+          "age": 20,
+          "gender": "Male",
+          "city": "Pune (Viman Nagar)",
+          "tier": "Tier 1",
+          "nccs": "A2",
+          "occupation": "Engineering Student",
+          "household_income_lpa": 12,
+          "primary_channel": "Blinkit & College Canteen",
+          "mindset": "Impulse snacker and beverage buyer on a strict pocket-money budget. Loves ₹20–₹50 single-serve packs, bold spicy/tangy flavors, and cold energy/protein drinks."
+        },
+        "draw": 5,
+        "text": "I am not yet convinced about Millet snack: single pack at INR 30. I would want more evidence behind its claims before trying it.",
+        "drivers": [],
+        "objections": [
+          "Brand trust"
+        ],
+        "similarities": [
+          0.6886992666774382,
+          0.5592371056969446,
+          0.3387467753881283,
+          0.21194691929765605,
+          0.20701152010777685
+        ],
+        "probabilities": [
+          0.49628651740135693,
+          0.3629006767487317,
+          0.13572782684977305,
+          0.005084979000138218,
+          0
+        ]
+      },
+      {
+        "id": "a-6",
+        "conceptId": "a",
+        "persona": {
+          "id": "IN_P06",
+          "name": "Meenakshi Sundaram",
+          "age": 52,
+          "gender": "Female",
+          "city": "Chennai (Anna Nagar)",
+          "tier": "Tier 1",
+          "nccs": "A2",
+          "occupation": "School Principal",
+          "household_income_lpa": 16,
+          "primary_channel": "Local Supermarket & BigBasket",
+          "mindset": "Health-conscious traditionalist. Avoids maida, palm oil, and artificial preservatives. Prefers millet-based, cold-pressed, or Ayurvedic formulations with clear FSSAI/clinical backing."
+        },
+        "draw": 6,
+        "text": "I am not yet convinced about Millet snack: single pack at INR 30. I would want more evidence behind its claims before trying it.",
+        "drivers": [],
+        "objections": [
+          "Brand trust"
+        ],
+        "similarities": [
+          0.3458878387501032,
+          0.6157375892514227,
+          0.6257009874138837,
+          0.3909527898512032,
+          0.2697053955560114
+        ],
+        "probabilities": [
+          0.08469820171893348,
+          0.3847120585013211,
+          0.3957891764301881,
+          0.13480056334955728,
+          0
+        ]
+      },
+      {
+        "id": "a-7",
+        "conceptId": "a",
+        "persona": {
+          "id": "IN_P07",
+          "name": "Vikramjit Singh",
+          "age": 31,
+          "gender": "Male",
+          "city": "Ludhiana",
+          "tier": "Tier 2",
+          "nccs": "A2",
+          "occupation": "Auto Parts Business Owner",
+          "household_income_lpa": 18,
+          "primary_channel": "Modern Trade & Amazon",
+          "mindset": "Brand-conscious, values visible prestige and strong efficacy. Willing to spend on grooming, supplements, and imported-style beverages if the packaging looks bold and masculine."
+        },
+        "draw": 7,
+        "text": "I am not yet convinced about Millet snack: single pack at INR 30. I would want a clearer value comparison with my usual purchase before trying it.",
+        "drivers": [],
+        "objections": [
+          "Price & value"
+        ],
+        "similarities": [
+          0.4191388891105239,
+          0.6606332689111303,
+          0.5692274812371687,
+          0.3351554553322496,
+          0.25417200023561753
+        ],
+        "probabilities": [
+          0.17051421175759868,
+          0.42012929570826857,
+          0.32564981596778086,
+          0.08370667656635193,
+          0
+        ]
+      },
+      {
+        "id": "a-8",
+        "conceptId": "a",
+        "persona": {
+          "id": "IN_P08",
+          "name": "Pooja Kumari",
+          "age": 27,
+          "gender": "Female",
+          "city": "Patna",
+          "tier": "Tier 2",
+          "nccs": "C1",
+          "occupation": "Government Exam Aspirant",
+          "household_income_lpa": 4.8,
+          "primary_channel": "Local Kirana & Flipkart",
+          "mindset": "Highly price-sensitive. Prefers ₹10–₹30 sachets or trial packs before committing to full bottles. Trusts TV-advertised brands and herbal/natural claims like haldi, neem, or aloe."
+        },
+        "draw": 8,
+        "text": "I would consider Millet snack: single pack at INR 30 for 35g. I would still compare the pack and claims with what I usually buy through quick commerce.",
+        "drivers": [
+          "Convenience"
+        ],
+        "objections": [],
+        "similarities": [
+          0.2480750034915096,
+          0.3090373009623461,
+          0.5706069601215408,
+          0.6702683574288487,
+          0.4616086667572726
+        ],
+        "probabilities": [
+          0,
+          0.05981262282020728,
+          0.31644939691789475,
+          0.4142313017046769,
+          0.20950667855722102
+        ]
+      },
+      {
+        "id": "a-9",
+        "conceptId": "a",
+        "persona": {
+          "id": "IN_P09",
+          "name": "Ananya Chatterjee",
+          "age": 34,
+          "gender": "Female",
+          "city": "Kolkata (Salt Lake)",
+          "tier": "Tier 1",
+          "nccs": "A1",
+          "occupation": "HR Manager & Mother of a 5-year-old",
+          "household_income_lpa": 20,
+          "primary_channel": "Swiggy Instamart & FirstCry",
+          "mindset": "Zero-compromise on kid safety and hygiene. Checks for 'no added sugar', 'dermatologically tested', and gentle formulations. Will switch brands quickly if a safer option appears."
+        },
+        "draw": 9,
+        "text": "I am not yet convinced about Millet snack: single pack at INR 30. I would want more evidence behind its claims before trying it.",
+        "drivers": [],
+        "objections": [
+          "Brand trust"
+        ],
+        "similarities": [
+          0.3271521909962648,
+          0.5710811375911898,
+          0.6658193562002213,
+          0.46664399662180334,
+          0.26330136521225295
+        ],
+        "probabilities": [
+          0.06532112456969331,
+          0.3148670452533212,
+          0.4117868094581711,
+          0.2080250207188144,
+          0
+        ]
+      },
+      {
+        "id": "a-10",
+        "conceptId": "a",
+        "persona": {
+          "id": "IN_P10",
+          "name": "Mahesh Patidar",
+          "age": 39,
+          "gender": "Male",
+          "city": "Indore",
+          "tier": "Tier 2",
+          "nccs": "B1",
+          "occupation": "Textile Trader",
+          "household_income_lpa": 11,
+          "primary_channel": "DMart & Local Grocery",
+          "mindset": "Taste and quantity come first for snacks and food. Loves chatpata, authentic Indian spices; rejects bland 'baked/diet' snacks that feel overpriced for half-empty packets."
+        },
+        "draw": 10,
+        "text": "I am not yet convinced about Millet snack: single pack at INR 30. I would want a clearer value comparison with my usual purchase before trying it.",
+        "drivers": [],
+        "objections": [
+          "Price & value"
+        ],
+        "similarities": [
+          0.3913312718014321,
+          0.6554205281973157,
+          0.5879427152664561,
+          0.3351845990203397,
+          0.2572903629772558
+        ],
+        "probabilities": [
+          0.142487926170697,
+          0.4232196132198367,
+          0.351489469703246,
+          0.08280299090622033,
+          0
+        ]
+      },
+      {
+        "id": "b-1",
+        "conceptId": "b",
+        "persona": {
+          "id": "IN_P01",
+          "name": "Aarav Mehta",
+          "age": 28,
+          "gender": "Male",
+          "city": "Mumbai (Andheri West)",
+          "tier": "Tier 1",
+          "nccs": "A1",
+          "occupation": "Product Manager",
+          "household_income_lpa": 24,
+          "primary_channel": "Quick Commerce (Zepto/Blinkit)",
+          "mindset": "Time-poor, reads nutrition labels for protein/sugar, willing to pay a 20-30% premium for convenience, clean ingredients, and aesthetic packaging."
+        },
+        "draw": 1,
+        "text": "I am not yet convinced about Millet snack: sharing pack at INR 75. I would want a clearer value comparison with my usual purchase before trying it.",
+        "drivers": [],
+        "objections": [
+          "Price & value"
+        ],
+        "similarities": [
+          0.6532067288174048,
+          0.5333111513401053,
+          0.28529025715450246,
+          0.20929725395198123,
+          0.23510023387064777
+        ],
+        "probabilities": [
+          0.5104054223033321,
+          0.37254994428463234,
+          0.08737646544588878,
+          0,
+          0.02966816796614676
+        ]
+      },
+      {
+        "id": "b-2",
+        "conceptId": "b",
+        "persona": {
+          "id": "IN_P02",
+          "name": "Sunita Deshmukh",
+          "age": 44,
+          "gender": "Female",
+          "city": "Chhatrapati Sambhajinagar",
+          "tier": "Tier 2",
+          "nccs": "B1",
+          "occupation": "Homemaker & Private Tutor",
+          "household_income_lpa": 8.5,
+          "primary_channel": "DMart & Local Kirana",
+          "mindset": "Strict 'paisa vasool' evaluator. Compares per-100g price against trusted legacy brands (HUL, Britannia, Dabur). Skeptical of unknown D2C brands unless offered on Buy-1-Get-1."
+        },
+        "draw": 2,
+        "text": "I would consider Millet snack: sharing pack at INR 75 for 100g. I would still compare the pack and claims with what I usually buy through quick commerce.",
+        "drivers": [
+          "Convenience"
+        ],
+        "objections": [],
+        "similarities": [
+          0.24847474426728555,
+          0.3472499707565639,
+          0.6149180302410847,
+          0.6249228105886472,
+          0.3488336862241327
+        ],
+        "probabilities": [
+          0,
+          0.10485408761702279,
+          0.38899507275072803,
+          0.39961557095091443,
+          0.10653526868133464
+        ]
+      },
+      {
+        "id": "b-3",
+        "conceptId": "b",
+        "persona": {
+          "id": "IN_P03",
+          "name": "Sneha Nair",
+          "age": 24,
+          "gender": "Female",
+          "city": "Bengaluru (Koramangala)",
+          "tier": "Tier 1",
+          "nccs": "A1",
+          "occupation": "UI/UX Designer",
+          "household_income_lpa": 14,
+          "primary_channel": "Nykaa, Blinkit, Swiggy Instamart",
+          "mindset": "Ingredient-obsessed skincare and wellness buyer (niacinamide, salicylic acid, matcha). Influenced by Instagram reviews; dislikes loud, cluttered traditional packaging."
+        },
+        "draw": 3,
+        "text": "I am not yet convinced about Millet snack: sharing pack at INR 75. I would want a clearer value comparison with my usual purchase before trying it.",
+        "drivers": [],
+        "objections": [
+          "Price & value"
+        ],
+        "similarities": [
+          0.614212339434906,
+          0.5916091231003572,
+          0.3546239138528821,
+          0.22189898745790118,
+          0.21331479020231522
+        ],
+        "probabilities": [
+          0.43149707682592153,
+          0.4071686123743637,
+          0.15209490280190371,
+          0.009239407997811025,
+          0
+        ]
+      },
+      {
+        "id": "b-4",
+        "conceptId": "b",
+        "persona": {
+          "id": "IN_P04",
+          "name": "Rajeshwar Tiwari",
+          "age": 36,
+          "gender": "Male",
+          "city": "Lucknow",
+          "tier": "Tier 2",
+          "nccs": "B2",
+          "occupation": "Bank Clerk",
+          "household_income_lpa": 7.2,
+          "primary_channel": "Neighborhood Kirana & Reliance Smart",
+          "mindset": "Family-first buyer. Prioritizes large family value packs, strong flavor/fragrance, and herbal/ayurvedic trust cues. Avoids anything perceived as 'fancy city hype'."
+        },
+        "draw": 4,
+        "text": "I am not yet convinced about Millet snack: sharing pack at INR 75. I would want more evidence behind its claims before trying it.",
+        "drivers": [],
+        "objections": [
+          "Brand trust"
+        ],
+        "similarities": [
+          0.6560537860287907,
+          0.5474200291854183,
+          0.3125514300946955,
+          0.22613712092283086,
+          0.21251779273273969
+        ],
+        "probabilities": [
+          0.49718682981341267,
+          0.37541255671710033,
+          0.11213386914801751,
+          0.015266744321469619,
+          0
+        ]
+      },
+      {
+        "id": "b-5",
+        "conceptId": "b",
+        "persona": {
+          "id": "IN_P05",
+          "name": "Rohan Kulkarni",
+          "age": 20,
+          "gender": "Male",
+          "city": "Pune (Viman Nagar)",
+          "tier": "Tier 1",
+          "nccs": "A2",
+          "occupation": "Engineering Student",
+          "household_income_lpa": 12,
+          "primary_channel": "Blinkit & College Canteen",
+          "mindset": "Impulse snacker and beverage buyer on a strict pocket-money budget. Loves ₹20–₹50 single-serve packs, bold spicy/tangy flavors, and cold energy/protein drinks."
+        },
+        "draw": 5,
+        "text": "I would consider Millet snack: sharing pack at INR 75 for 100g. I would still compare the pack and claims with what I usually buy through quick commerce.",
+        "drivers": [
+          "Convenience"
+        ],
+        "objections": [],
+        "similarities": [
+          0.21672216543553444,
+          0.3646153213305508,
+          0.5853565683429545,
+          0.64832995792735,
+          0.40295293190269094
+        ],
+        "probabilities": [
+          0,
+          0.1303751527653815,
+          0.3249695112852049,
+          0.38048367783019044,
+          0.16417165811922327
+        ]
+      },
+      {
+        "id": "b-6",
+        "conceptId": "b",
+        "persona": {
+          "id": "IN_P06",
+          "name": "Meenakshi Sundaram",
+          "age": 52,
+          "gender": "Female",
+          "city": "Chennai (Anna Nagar)",
+          "tier": "Tier 1",
+          "nccs": "A2",
+          "occupation": "School Principal",
+          "household_income_lpa": 16,
+          "primary_channel": "Local Supermarket & BigBasket",
+          "mindset": "Health-conscious traditionalist. Avoids maida, palm oil, and artificial preservatives. Prefers millet-based, cold-pressed, or Ayurvedic formulations with clear FSSAI/clinical backing."
+        },
+        "draw": 6,
+        "text": "I would consider Millet snack: sharing pack at INR 75 for 100g. I would still compare the pack and claims with what I usually buy through quick commerce.",
+        "drivers": [
+          "Convenience"
+        ],
+        "objections": [],
+        "similarities": [
+          0.2158371456556781,
+          0.2921989542607871,
+          0.5585012296011567,
+          0.6928690312844256,
+          0.4764619144436361
+        ],
+        "probabilities": [
+          0,
+          0.06601794831721297,
+          0.2962473021175168,
+          0.41241383548102956,
+          0.22532091408424063
+        ]
+      },
+      {
+        "id": "b-7",
+        "conceptId": "b",
+        "persona": {
+          "id": "IN_P07",
+          "name": "Vikramjit Singh",
+          "age": 31,
+          "gender": "Male",
+          "city": "Ludhiana",
+          "tier": "Tier 2",
+          "nccs": "A2",
+          "occupation": "Auto Parts Business Owner",
+          "household_income_lpa": 18,
+          "primary_channel": "Modern Trade & Amazon",
+          "mindset": "Brand-conscious, values visible prestige and strong efficacy. Willing to spend on grooming, supplements, and imported-style beverages if the packaging looks bold and masculine."
+        },
+        "draw": 7,
+        "text": "I would consider Millet snack: sharing pack at INR 75 for 100g. I would still compare the pack and claims with what I usually buy through quick commerce.",
+        "drivers": [
+          "Convenience"
+        ],
+        "objections": [],
+        "similarities": [
+          0.23702477503904837,
+          0.3646779285955041,
+          0.6054824124085925,
+          0.6702106663640586,
+          0.41862151986907303
+        ],
+        "probabilities": [
+          0,
+          0.11491035093427011,
+          0.3316768543114863,
+          0.38994369825667463,
+          0.16346909649756888
+        ]
+      },
+      {
+        "id": "b-8",
+        "conceptId": "b",
+        "persona": {
+          "id": "IN_P08",
+          "name": "Pooja Kumari",
+          "age": 27,
+          "gender": "Female",
+          "city": "Patna",
+          "tier": "Tier 2",
+          "nccs": "C1",
+          "occupation": "Government Exam Aspirant",
+          "household_income_lpa": 4.8,
+          "primary_channel": "Local Kirana & Flipkart",
+          "mindset": "Highly price-sensitive. Prefers ₹10–₹30 sachets or trial packs before committing to full bottles. Trusts TV-advertised brands and herbal/natural claims like haldi, neem, or aloe."
+        },
+        "draw": 8,
+        "text": "I would consider Millet snack: sharing pack at INR 75 for 100g. I would still compare the pack and claims with what I usually buy through quick commerce.",
+        "drivers": [
+          "Convenience"
+        ],
+        "objections": [],
+        "similarities": [
+          0.20824812845057278,
+          0.23134316537677926,
+          0.3972526761214371,
+          0.6517747949598589,
+          0.5705094353292809
+        ],
+        "probabilities": [
+          0,
+          0.02268918285230219,
+          0.18568312991761465,
+          0.43573247656868774,
+          0.35589521066139546
+        ]
+      },
+      {
+        "id": "b-9",
+        "conceptId": "b",
+        "persona": {
+          "id": "IN_P09",
+          "name": "Ananya Chatterjee",
+          "age": 34,
+          "gender": "Female",
+          "city": "Kolkata (Salt Lake)",
+          "tier": "Tier 1",
+          "nccs": "A1",
+          "occupation": "HR Manager & Mother of a 5-year-old",
+          "household_income_lpa": 20,
+          "primary_channel": "Swiggy Instamart & FirstCry",
+          "mindset": "Zero-compromise on kid safety and hygiene. Checks for 'no added sugar', 'dermatologically tested', and gentle formulations. Will switch brands quickly if a safer option appears."
+        },
+        "draw": 9,
+        "text": "I would consider Millet snack: sharing pack at INR 75 for 100g. I would still compare the pack and claims with what I usually buy through quick commerce.",
+        "drivers": [
+          "Convenience"
+        ],
+        "objections": [],
+        "similarities": [
+          0.21265942240966001,
+          0.23006464828306622,
+          0.2960187602890964,
+          0.5148148361608985,
+          0.6845351443778683
+        ],
+        "probabilities": [
+          0,
+          0.019896332233806942,
+          0.09529006364539969,
+          0.3454011192939224,
+          0.539412484826871
+        ]
+      },
+      {
+        "id": "b-10",
+        "conceptId": "b",
+        "persona": {
+          "id": "IN_P10",
+          "name": "Mahesh Patidar",
+          "age": 39,
+          "gender": "Male",
+          "city": "Indore",
+          "tier": "Tier 2",
+          "nccs": "B1",
+          "occupation": "Textile Trader",
+          "household_income_lpa": 11,
+          "primary_channel": "DMart & Local Grocery",
+          "mindset": "Taste and quantity come first for snacks and food. Loves chatpata, authentic Indian spices; rejects bland 'baked/diet' snacks that feel overpriced for half-empty packets."
+        },
+        "draw": 10,
+        "text": "I would consider Millet snack: sharing pack at INR 75 for 100g. I would still compare the pack and claims with what I usually buy through quick commerce.",
+        "drivers": [
+          "Convenience"
+        ],
+        "objections": [],
+        "similarities": [
+          0.22198010589976527,
+          0.23002187100712718,
+          0.2963513883586696,
+          0.5762154553074255,
+          0.6538776706896623
+        ],
+        "probabilities": [
+          0,
+          0.009258882616909377,
+          0.08562734240093962,
+          0.407848709224653,
+          0.49726506575749807
+        ]
+      }
+    ],
+    "concepts": [
+      {
+        "conceptId": "a",
+        "count": 10,
+        "distribution": [
+          0.1533289566983757,
+          0.251640867064652,
+          0.2955132891054843,
+          0.20339041941604744,
+          0.09612646771544056
+        ],
+        "mean": 2.837344574385525,
+        "topTwo": 29.9516887131488
+      },
+      {
+        "conceptId": "b",
+        "count": 10,
+        "distribution": [
+          0.14390893289426662,
+          0.16231330507130018,
+          0.20600945138246998,
+          0.27959452399253526,
+          0.20817378665942785
+        ],
+        "mean": 3.2458109264515573,
+        "topTwo": 48.77683106519631
+      }
+    ],
+    "uniquePersonas": 10,
+    "generatedAt": 1795452909327,
+    "reactionModel": "Illustrative fixture (no LLM)",
+    "embeddingModel": "Illustrative similarities (no embeddings)",
+    "anchorVersion": "efdacc997108",
+    "calibrated": false
+  },
+  "createdAt": 1795452909249,
+  "updatedAt": 1795452909327
+}

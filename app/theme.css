@@ -1,0 +1,99 @@
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  flex-shrink: 0;
+}
+.nav-actions > button:not(.theme-toggle) {
+  border: 0;
+  border-radius: var(--radius-control);
+}
+.nav-actions .button-primary {
+  border-radius: var(--radius-pill);
+}
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  flex-shrink: 0;
+  border: 1px solid color-mix(in srgb, var(--foreground) 15%, transparent);
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--background) 25%, transparent);
+  color: var(--foreground);
+  cursor: pointer;
+  transition:
+    background-color 0.2s,
+    border-color 0.2s;
+}
+.theme-toggle:hover {
+  background: var(--secondary);
+  border-color: var(--brand);
+}
+.theme-toggle:disabled {
+  cursor: default;
+}
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+}
+.brand-logo img {
+  display: block;
+  height: 100%;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
+.brand-logo .brand-logo-dark {
+  display: none;
+}
+.dark .brand-logo .brand-logo-light {
+  display: none;
+}
+.dark .brand-logo .brand-logo-dark {
+  display: block;
+}
+.brand-logo-signature {
+  display: block;
+  width: 100%;
+}
+.brand-logo-signature img {
+  width: 100%;
+  height: auto;
+}
+
+.dark .site-nav {
+  border-color: oklch(1 0 0 / 0.15);
+  background: linear-gradient(
+    135deg,
+    oklch(0.26 0.025 265 / 0.65),
+    oklch(0.18 0.02 265 / 0.35)
+  );
+  box-shadow:
+    inset 0 1px 0 oklch(1 0 0 / 0.14),
+    inset 0 -1px 0 oklch(1 0 0 / 0.03),
+    0 8px 28px oklch(0 0 0 / 0.16);
+}
+.dark .mobile-navigation {
+  background: oklch(0.18 0.02 265 / 0.9);
+  border-color: oklch(1 0 0 / 0.12);
+}
+.dark .button-primary:hover {
+  background: color-mix(in srgb, var(--brand) 88%, white);
+}
+.dark .page-grain {
+  opacity: 0.018;
+}
+.dark .bg-soft {
+  background-color: var(--secondary);
+}
+@media (max-width: 767px) {
+  .nav-actions {
+    gap: 0.25rem;
+  }
+  .theme-toggle {
+    width: 2.25rem;
+    height: 2.25rem;
+  }
+}

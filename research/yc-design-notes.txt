@@ -1,0 +1,213 @@
+YC WEBSITE RESEARCH — 20 NOVEMBER 2026
+
+SCOPE AND METHOD
+
+Source: https://www.ycombinator.com/companies
+Collected the complete public company results for all four 2026 batches and the
+newer 2027 labels already present in the directory. Future batch labels are
+directory entries, not a claim that those cohorts have completed the programme.
+
+Directory batch label     Company listings     Website addresses
+Summer 2027                       1                    1
+Winter 2027                      18                   17
+Fall 2026                       238                  238
+Summer 2026                     226                  226
+Spring 2026                     193                  193
+Winter 2026                     198                  197
+TOTAL                          874                  872
+
+Attempted an HTTP homepage scan of all 872 website addresses:
+861 successful responses, 7 unsuccessful HTTP responses, 4 request failures.
+This screening records response status, page title, and available HTML headings.
+It is not a claim to have manually read or visually audited every website.
+
+Opened and visually inspected 24 selected homepages in rendered Chrome.
+Read 10 additional pages across Lucebox, Munito, Riften, Omanta, and Induction Labs.
+Allowed animation-heavy pages extra time before reviewing their final appearance.
+Selection emphasised research labs, AI products, infrastructure, and developer
+tools relevant to Vyoma's company and product architecture.
+
+The full list, including website, YC profile, industry, response status, and
+whether a rendered visual review was performed, is in yc-recent-batches.csv.
+Screenshots are in yc-reference-screenshots/.
+
+OBSERVATIONS FROM THE RENDERED SAMPLE
+
+There is no single YC visual style. The references fall into several distinct
+approaches, and those approaches serve different business models.
+
+Research-company sites:
+Induction Labs, Riften, Omanta, Osseus, General Context Labs, Perceptual Labs.
+These often emphasise a research thesis, an editorial voice, and a distinctive
+visual environment. Research output or the company's approach supplies depth.
+
+Product and infrastructure sites:
+Lucebox, Munito, Tesser, Context.dev, Terse, Caveman, Memorable.
+These explain a specific technical category and give a tangible product entry:
+hardware, an interface, a code sample, installation, or a capability diagram.
+
+Expressive independent identities:
+Tilo, Boat, Letter.
+Their illustration, typography, colour, or interaction makes them recognisable.
+The identity is coherent across the page rather than an isolated decorative hero.
+
+The useful commonality is the relationship between positioning and presentation.
+The most relevant examples make a deliberate choice about what the visitor
+should understand first. Their actual visual styles differ substantially.
+
+INDIVIDUAL HOMEPAGE OBSERVATIONS
+
+Memorable — Summer 2027 — https://www.memorable.sh/
+Dark technical presentation with animated character fields and a clearly named
+memory product. Installation and dashboard entry make the offering concrete.
+An initial loading animation needed additional time before visual inspection.
+
+Lucebox — Winter 2027 — https://www.lucebox.com/
+A product photograph dominates a restrained white layout. The workstation is
+immediately tangible. Separate hardware, engine, system, and platform pages carry
+specific information instead of repeating broad brand statements.
+
+Plyxl — Winter 2027 — https://plyxl.com/
+Distinctive monochrome sheep/cloud imagery surrounds an explicit business offer.
+A large workflow-interface preview connects the claim to the product experience.
+
+Tesser — Winter 2027 — https://tesser.sh/
+Black and pale-yellow visual system with geometric forms. A concise technical
+category, installation command, and documentation create a developer entry path.
+
+Xulux — Winter 2027 — https://xulux.ai/
+Dark orange-accented layout with a narrowly defined audience. A visible product
+demonstration supports the explanation of the evaluation workflow.
+
+Tilo — Fall 2026 — https://tilo.so
+An unusually distinctive editorial grid: oversized wordmark, primary colours,
+halftone imagery, and a clear computing philosophy. Strong identity reference,
+although its exact aesthetic should not be copied into Vyoma.
+
+Munito AI — Fall 2026 — https://munito.ai
+Recognisable violet/lime identity and a capability diagram explaining the offer.
+Navigation separates products, deployment contexts, industries, and use cases.
+Useful reference for organising a portfolio with technical depth.
+
+Boat — Fall 2026 — https://boat.dev
+Blue pixel-art landscape integrated with the nautical brand. The technical offer
+and platform-specific installation appear directly in the hero.
+
+Caveman — Fall 2026 — https://caveman.so
+Large product-led type, actual interface previews, and explicit entry options.
+Its published numerical claims were observed as website content, not independently
+verified and not suitable for reuse as Vyoma claims.
+
+Terse — Fall 2026 — https://www.useterse.ai/
+Developer-focused layout with code occupying substantial space in the hero.
+The code and installation path explain how the product fits into a workflow.
+
+Letter — Fall 2026 — https://letter.dev
+Serif editorial typography with colourful geometric fields at the page edges.
+The page pairs an identifiable visual system with a very specific product role.
+
+Plover Labs — Fall 2026 — https://ploverlabs.ai/
+A deliberately sparse, text-led presentation. It states a narrow thesis and uses
+available customer evidence, rather than filling the page with generic sections.
+
+Ageospatial — Fall 2026 — https://ageospatial.com/
+Geospatial point-cloud imagery makes the subject visible in the hero itself.
+The visual is directly connected to the company's field of work.
+
+Perceptual Labs — Fall 2026 — https://www.perceptuallabs.com/
+Immersive particle imagery and a short research proposition. A company-thesis
+reference rather than a model for a detailed product catalogue.
+
+The Company Company — Fall 2026 — https://www.thecompany.company
+Editorial headline, pixel texture, and an immediately visible workspace preview.
+The preview demonstrates the broad company-level proposition in a concrete form.
+
+Induction Labs — Summer 2026 — https://inductionlabs.com
+Restrained editorial copy and a large abstract blue composition. The identity
+carries into research/news material rather than depending on repeated sales blocks.
+
+Riften — Summer 2026 — https://riften.ai
+An unusually minimal dark homepage with floating organic spheres and serif type.
+About and Research are separate destinations. A useful example of restraint,
+but too little explanation for Vyoma's entire product offering on its own.
+
+Omanta — Summer 2026 — https://omanta.com/
+Carefully composed serif typography and biological imagery support a specific
+research service. The narrative extends into a clinician page and founder page.
+Useful for studying how language, subject matter, and visual direction align.
+
+Autoresearch, Inc. — Summer 2026 — https://autoresearch.inc
+An extremely minimal homepage centred on an animated mark, with About and Blog.
+Useful as a boundary example: distinctive identity does not always mean enough
+product explanation for a company with a broad portfolio.
+
+General Context Labs — Summer 2026 — https://generalcontextlabs.com
+A coherent illustrated world gives the company its visual identity. The short
+company description sits within that world instead of competing with many cards.
+
+Palette — Summer 2026 — https://palettelabs.com/
+A media-led product introduction with a large changing visual surface. The model
+family and audience are explained alongside the visual, with product navigation.
+The video surface needed additional loading time to inspect accurately.
+
+Osseus — Summer 2026 — https://osseus.ai/
+An atmospheric architectural landscape, restrained type, and a direct statement
+of the company's research category. Identity-led without a dense homepage.
+
+Context.dev — Summer 2026 — https://context.dev
+Specific product-category language and a visible multi-mode search/scrape surface.
+Useful for studying how several related capabilities can sit under one clear offer.
+
+Tenor — Summer 2026 — https://heytenor.com/
+A cinematic landscape supports a compact company thesis. Few navigation choices
+and a focused narrative create a different impression from a catalogue-led site.
+
+SECONDARY PAGES READ
+
+https://www.lucebox.com/hardware
+https://www.lucebox.com/platform
+https://munito.ai/inference
+https://munito.ai/solutions/document-ai
+https://riften.ai/about/
+https://riften.ai/research/
+https://omanta.com/clinicians.html
+https://omanta.com/leadership.html
+https://inductionlabs.com/news
+https://inductionlabs.com/news/intrinsic-discovery
+
+Particularly useful distinction: Lucebox's product pages move into specifications
+and daily operation; Munito's pages move into actual use cases and commercial
+details; research sites move into a thesis and published work. Separate pages need
+distinct substance, not a shared template populated with different slogans.
+
+IMPLICATIONS FOR VYOMA — RECOMMENDATIONS, NOT IMPLEMENTED CHANGES
+
+1. Establish the company's central proposition before choosing a hero aesthetic.
+   Nine product names alone do not explain why the company and portfolio belong
+   together or which buyer should start with which product.
+
+2. Develop a recognisable visual language that relates to Vyoma's actual work.
+   A globe can communicate global reach, but it does not demonstrate document
+   intelligence, software assistance, or how an AI product handles information.
+
+3. Use a company-level identity with product-level specificity.
+   Study Induction/Omanta for editorial intention, Munito/Lucebox for information
+   architecture, and Context.dev for an intelligible capability demonstration.
+   This is a synthesis of principles, not a proposal to copy their designs.
+
+4. Make product pages meaningfully different.
+   Explain real input, process, output, audience, access, and evidence for each.
+   The current Vyoma pages need more actual product material to achieve that.
+
+5. Treat claims and proof separately from design.
+   Do not transfer another site's metrics, customers, credentials, or technical
+   promises. Add those elements only when Vyoma can substantiate them.
+
+6. Preserve the requested multi-page navigation.
+   Some references use long pages or anchor navigation. That observation does
+   not override the owner's requirement for separate primary navigation pages.
+
+APPLICATION STATE
+
+This pass changed research files only. No public pages, copy, styling, navigation,
+or deployment were changed during the research.

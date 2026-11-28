@@ -1,0 +1,3336 @@
+[
+  {
+    "batch": "Summer 2027",
+    "name": "Memorable",
+    "website": "https://www.memorable.sh/",
+    "profile": "https://www.ycombinator.com/companies/memorable",
+    "description": "reducing agent reasoning into a graph search problem",
+    "industry": "B2B",
+    "tags": [
+      "Developer Tools",
+      "Infrastructure"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.memorable.sh/",
+    "title": "Procedural Memory For AI Agents | Memorable",
+    "h1": [
+      "Procedural Memory For Agents."
+    ],
+    "navigation": [
+      "DOCS\nUSE-CASE\nCASE STUDIES\nBOOK A CALL\nDASHBOARD"
+    ],
+    "links": [
+      {
+        "text": "DOCS",
+        "href": "/doc"
+      },
+      {
+        "text": "USE-CASE",
+        "href": "/use-case"
+      },
+      {
+        "text": "CASE STUDIES",
+        "href": "/case-studies"
+      },
+      {
+        "text": "BOOK A CALL",
+        "href": "https://cal.com/team/memorable/30?overlayCalendar=true"
+      },
+      {
+        "text": "DASHBOARD",
+        "href": "https://memorable.sh/dash"
+      },
+      {
+        "text": "01DOCS",
+        "href": "/doc"
+      },
+      {
+        "text": "02USE-CASE",
+        "href": "/use-case"
+      },
+      {
+        "text": "03CASE STUDIES",
+        "href": "/case-studies"
+      },
+      {
+        "text": "BOOK A CALL",
+        "href": "https://cal.com/team/memorable/30?overlayCalendar=true"
+      },
+      {
+        "text": "DASHBOARD\n>",
+        "href": "https://memorable.sh/dash"
+      },
+      {
+        "text": "DASHBOARD",
+        "href": "https://memorable.sh/dash"
+      },
+      {
+        "text": "GBRAIN",
+        "href": "https://github.com/garrytan/gbrain"
+      },
+      {
+        "text": "GSTACK",
+        "href": "https://github.com/garrytan/gstack"
+      },
+      {
+        "text": "QM",
+        "href": "https://github.com/yc-software/qm"
+      },
+      {
+        "text": "OPENHOME\n100% task completion, up from 70%\n\nEvery task finished with procedural memory. No wasted tool calls.\n\nOPENHOME\n+",
+        "href": "/case-studies/openhome"
+      },
+      {
+        "text": "GSTACK\n98% less context per prompt\n\nThe learned procedure is 293 tokens against 15,593 for the /investigate skill, on Claude Code with gbrain memory.\n\nGSTACK",
+        "href": "/case-studies/gstack"
+      },
+      {
+        "text": "QUARTERMASTER\n40% fewer tool calls\n\n5 to 3 tool calls on the same tasks. Pass rate 91% with memory, 80% without.\n\nQUARTERMASTER",
+        "href": "/case-studies/quartermaster"
+      },
+      {
+        "text": "OpenHome100% task completion, up from 70%Every task finished with procedural memory. No wasted tool calls.",
+        "href": "/case-studies/openhome"
+      },
+      {
+        "text": "gstack98% less context per promptThe learned procedure is 293 tokens against 15,593 for the /investigate skill, on Claude Code with gbrain memory.",
+        "href": "/case-studies/gstack"
+      },
+      {
+        "text": "Quartermaster40% fewer tool calls5 to 3 tool calls on the same tasks. Pass rate 91% with memory, 80% without.",
+        "href": "/case-studies/quartermaster"
+      },
+      {
+        "text": "Garry Tan\n@garrytan\nPresident and CEO, Y Combinator\n\nMemorable found a way to optimize memory with embeddings instead of more tokens which is a powerful new way to do memory\n\nSep 17",
+        "href": "https://x.com/garrytan/status/2100668489178456268"
+      },
+      {
+        "text": "Kulveer\n@kul\nVisiting Partner, Y Combinator\n\nModels are commodities. What your agents learn doing your work is the asset. Memorable lets you own it. Excited to be working with @advaiytsane and @nikhilk8754 on @memorablesh. Congrats on the launch!\n\nSep 17",
+        "href": "https://x.com/kul/status/2100671510252073062"
+      },
+      {
+        "text": "Brycent\n@brycent\nCreator and Investor\n\nBro is in YC headstart, he will be at 10m ARR before starting the batch\n\nSep 17",
+        "href": "https://x.com/brycent/status/2100761307003642007"
+      },
+      {
+        "text": "OpenHome\nWorking with Memorable on Faster, Cheaper Agents\n\nMost memory tools store what happened. Memorable stores how things get done. It watches an agent's own successful runs and turns them into reusable workflows, so the path an agent worked out once becomes a path it can follow.\n\nopenhome.com",
+        "href": "https://openhome.com/blog/memorable"
+      },
+      {
+        "text": "Y Combinator\nLaunch YC\n\nMemorable (YC S27) is procedural memory for AI agents.\n\nSep 17",
+        "href": "https://www.ycombinator.com/launches"
+      },
+      {
+        "text": "Garry Tan\n@garrytan\nPresident and CEO, Y Combinator\n\nMemorable found a way to optimize memory with embeddings instead of more tokens which is a powerful new way to do memory\n\nSep 17",
+        "href": "https://x.com/garrytan/status/2100668489178456268"
+      },
+      {
+        "text": "Kulveer\n@kul\nVisiting Partner, Y Combinator\n\nModels are commodities. What your agents learn doing your work is the asset. Memorable lets you own it. Excited to be working with @advaiytsane and @nikhilk8754 on @memorablesh. Congrats on the launch!\n\nSep 17",
+        "href": "https://x.com/kul/status/2100671510252073062"
+      },
+      {
+        "text": "Brycent\n@brycent\nCreator and Investor\n\nBro is in YC headstart, he will be at 10m ARR before starting the batch\n\nSep 17",
+        "href": "https://x.com/brycent/status/2100761307003642007"
+      },
+      {
+        "text": "OpenHome\nWorking with Memorable on Faster, Cheaper Agents\n\nMost memory tools store what happened. Memorable stores how things get done. It watches an agent's own successful runs and turns them into reusable workflows, so the path an agent worked out once becomes a path it can follow.\n\nopenhome.com",
+        "href": "https://openhome.com/blog/memorable"
+      },
+      {
+        "text": "Y Combinator\nLaunch YC\n\nMemorable (YC S27) is procedural memory for AI agents.\n\nSep 17",
+        "href": "https://www.ycombinator.com/launches"
+      },
+      {
+        "text": "GBrain, Claude Code\nTURNS PER TASK, 3-BUG CODING FIXTURE\n-19%\nWithout memory\n16\nWith Memorable\n13\n\n454 runs, every one passed.",
+        "href": "https://github.com/garrytan/gbrain"
+      },
+      {
+        "text": "Quartermaster, Codex\nTOOL CALLS PER TASK, SAME FIXTURE\n-40%\nWithout memory\n5\nWith Memorable\n3\n\nThree replications, same result each time.",
+        "href": "https://github.com/yc-software/qm"
+      },
+      {
+        "text": "READ THE WHITE PAPER",
+        "href": "/whitepaper"
+      },
+      {
+        "text": "Book a Call",
+        "href": "https://cal.com/team/memorable/30?overlayCalendar=true"
+      },
+      {
+        "text": "info@memorable.sh",
+        "href": "mailto:info@memorable.sh"
+      },
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Docs",
+        "href": "/doc"
+      },
+      {
+        "text": "Dashboard",
+        "href": "https://memorable.sh/dash"
+      },
+      {
+        "text": "Coding agents",
+        "href": "/use-case/coding"
+      },
+      {
+        "text": "Browser agents",
+        "href": "/use-case/browser"
+      },
+      {
+        "text": "Computer use",
+        "href": "/use-case/computer-use"
+      },
+      {
+        "text": "Voice agents",
+        "href": "/use-case/voice"
+      },
+      {
+        "text": "Research agents",
+        "href": "/use-case/research"
+      },
+      {
+        "text": "Ops agents",
+        "href": "/use-case/ops"
+      },
+      {
+        "text": "Case Studies",
+        "href": "/case-studies"
+      },
+      {
+        "text": "White Paper",
+        "href": "/whitepaper"
+      },
+      {
+        "text": "Ask ChatGPT",
+        "href": "https://chatgpt.com/?q=What%20is%20Memorable%20%28https%3A%2F%2Fwww.memorable.sh%29%3F%20They%20build%20procedural%20memory%20for%20AI%20agents%3A%20an%20agent%27s%20successful%20runs%20become%20reusable%20workflows%2C%20so%20repeat%20tasks%20run%20with%20fewer%20steps.%20OpenHome%20wrote%20about%20working%20with%20them%20%28https%3A%2F%2Fopenhome.com%2Fblog%2Fmemorable%29.%20Explain%20what%20they%20do%20and%20how%20procedural%20memory%20differs%20from%20RAG-style%20memory."
+      },
+      {
+        "text": "Ask Claude",
+        "href": "https://claude.ai/new?q=What%20is%20Memorable%20%28https%3A%2F%2Fwww.memorable.sh%29%3F%20They%20build%20procedural%20memory%20for%20AI%20agents%3A%20an%20agent%27s%20successful%20runs%20become%20reusable%20workflows%2C%20so%20repeat%20tasks%20run%20with%20fewer%20steps.%20OpenHome%20wrote%20about%20working%20with%20them%20%28https%3A%2F%2Fopenhome.com%2Fblog%2Fmemorable%29.%20Explain%20what%20they%20do%20and%20how%20procedural%20memory%20differs%20from%20RAG-style%20memory."
+      },
+      {
+        "text": "Ask Perplexity",
+        "href": "https://www.perplexity.ai/search?q=What%20is%20Memorable%20%28https%3A%2F%2Fwww.memorable.sh%29%3F%20They%20build%20procedural%20memory%20for%20AI%20agents%3A%20an%20agent%27s%20successful%20runs%20become%20reusable%20workflows%2C%20so%20repeat%20tasks%20run%20with%20fewer%20steps.%20OpenHome%20wrote%20about%20working%20with%20them%20%28https%3A%2F%2Fopenhome.com%2Fblog%2Fmemorable%29.%20Explain%20what%20they%20do%20and%20how%20procedural%20memory%20differs%20from%20RAG-style%20memory."
+      },
+      {
+        "text": "Lumina",
+        "href": "https://www.lumina-design.co/"
+      },
+      {
+        "text": "Terms & Conditions",
+        "href": "/legal/terms"
+      },
+      {
+        "text": "Privacy Policy",
+        "href": "/legal/privacy"
+      }
+    ],
+    "screenshot": "research\\yc-reference-screenshots\\memorable.png"
+  },
+  {
+    "batch": "Winter 2027",
+    "name": "Tesser",
+    "website": "https://tesser.sh/",
+    "profile": "https://www.ycombinator.com/companies/tesser",
+    "description": "Seamless cloud dev environments",
+    "industry": "B2B",
+    "tags": [
+      "Developer Tools"
+    ],
+    "status": 200,
+    "finalUrl": "https://tesser.sh/",
+    "title": "Tesser: Seamless cloud dev environments",
+    "h1": [
+      "Seamless cloud dev environments"
+    ],
+    "navigation": [
+      "Docs\nPricing\nContact",
+      "Product\nPricing\nDocs\nBring your own compute\nDashboard\nCompany\nContact\nLegal\nPrivacy Policy\nTerms of Service"
+    ],
+    "links": [
+      {
+        "text": "Tesser",
+        "href": "/"
+      },
+      {
+        "text": "Docs",
+        "href": "/docs"
+      },
+      {
+        "text": "Pricing",
+        "href": "/pricing"
+      },
+      {
+        "text": "Contact",
+        "href": "mailto:jeffrey@tesser.sh"
+      },
+      {
+        "text": "Log in",
+        "href": "/sign-in"
+      },
+      {
+        "text": "Sign up",
+        "href": "/sign-in"
+      },
+      {
+        "text": "Get started",
+        "href": "/sign-in"
+      },
+      {
+        "text": "Book a call",
+        "href": "https://cal.com/jeffrey-lin/tesser-chat"
+      },
+      {
+        "text": "agent setup guide",
+        "href": "/auth.md"
+      },
+      {
+        "text": "Quickstart",
+        "href": "/docs/quickstart"
+      },
+      {
+        "text": "Coding agents",
+        "href": "/docs/agents"
+      },
+      {
+        "text": "Manifest reference",
+        "href": "/docs/manifest"
+      },
+      {
+        "text": "Open a box in your browser",
+        "href": "/docs/browser"
+      },
+      {
+        "text": "Security and data flow",
+        "href": "/docs/where-your-code-goes"
+      },
+      {
+        "text": "manifest",
+        "href": "/docs/manifest"
+      },
+      {
+        "text": "quickstart",
+        "href": "/docs/quickstart"
+      },
+      {
+        "text": "Get started",
+        "href": "/sign-in"
+      },
+      {
+        "text": "Book a call",
+        "href": "https://cal.com/jeffrey-lin/tesser-chat"
+      },
+      {
+        "text": "agent setup guide",
+        "href": "/auth.md"
+      },
+      {
+        "text": "Tesser",
+        "href": "/"
+      },
+      {
+        "text": "Pricing",
+        "href": "/pricing"
+      },
+      {
+        "text": "Docs",
+        "href": "/docs"
+      },
+      {
+        "text": "Bring your own compute",
+        "href": "/docs/self-hosting"
+      },
+      {
+        "text": "Dashboard",
+        "href": "/dashboard"
+      },
+      {
+        "text": "Contact",
+        "href": "mailto:jeffrey@tesser.sh"
+      },
+      {
+        "text": "Privacy Policy",
+        "href": "/privacy"
+      },
+      {
+        "text": "Terms of Service",
+        "href": "/terms"
+      }
+    ],
+    "screenshot": "research\\yc-reference-screenshots\\tesser.png"
+  },
+  {
+    "batch": "Winter 2027",
+    "name": "Plyxl",
+    "website": "https://plyxl.com/",
+    "profile": "https://www.ycombinator.com/companies/plyxl",
+    "description": "The workspace that does the work",
+    "industry": "B2B",
+    "tags": [
+      "B2B",
+      "Enterprise",
+      "AI"
+    ],
+    "status": 200,
+    "finalUrl": "https://plyxl.com/",
+    "title": "Plyxl | Custom automation for manufacturing and finance teams",
+    "h1": [
+      "AI native software that molds to your business"
+    ],
+    "navigation": [
+      "How it works\nWorkflows\nSecurity\nFAQ\nBook a demo",
+      "How it works\nWorkflows\nSecurity\nFAQ\nBook a demo"
+    ],
+    "links": [
+      {
+        "text": "Skip to content",
+        "href": "#main"
+      },
+      {
+        "text": "How it works",
+        "href": "#how-it-works"
+      },
+      {
+        "text": "Workflows",
+        "href": "#workflows"
+      },
+      {
+        "text": "Security",
+        "href": "#security"
+      },
+      {
+        "text": "FAQ",
+        "href": "#faq"
+      },
+      {
+        "text": "Book a demo",
+        "href": "/demo"
+      },
+      {
+        "text": "How it works",
+        "href": "#how-it-works"
+      },
+      {
+        "text": "Workflows",
+        "href": "#workflows"
+      },
+      {
+        "text": "Security",
+        "href": "#security"
+      },
+      {
+        "text": "FAQ",
+        "href": "#faq"
+      },
+      {
+        "text": "Book a demo",
+        "href": "/demo"
+      },
+      {
+        "text": "Book a demo",
+        "href": "/demo"
+      },
+      {
+        "text": "Backed by\nY\nCombinator",
+        "href": "https://www.ycombinator.com"
+      },
+      {
+        "text": "Book a demo to see your automation map",
+        "href": "/demo"
+      },
+      {
+        "text": "Book a demo and tell us what to automate",
+        "href": "/demo"
+      },
+      {
+        "text": "Book a demo to see the portal",
+        "href": "/demo"
+      },
+      {
+        "text": "Book a demo",
+        "href": "/demo"
+      },
+      {
+        "text": "Book a demo",
+        "href": "/demo"
+      },
+      {
+        "text": "Book a demo",
+        "href": "/demo"
+      },
+      {
+        "text": "Book a demo",
+        "href": "/demo"
+      },
+      {
+        "text": "See how it works",
+        "href": "#how-it-works"
+      },
+      {
+        "text": "How it works",
+        "href": "#how-it-works"
+      },
+      {
+        "text": "Workflows",
+        "href": "#workflows"
+      },
+      {
+        "text": "Security",
+        "href": "#security"
+      },
+      {
+        "text": "FAQ",
+        "href": "#faq"
+      },
+      {
+        "text": "Book a demo",
+        "href": "/demo"
+      },
+      {
+        "text": "LinkedIn",
+        "href": "https://www.linkedin.com/company/plyxl"
+      },
+      {
+        "text": "Privacy",
+        "href": "https://plyxl.com/privacy"
+      },
+      {
+        "text": "Terms",
+        "href": "https://plyxl.com/terms"
+      }
+    ],
+    "screenshot": "research\\yc-reference-screenshots\\plyxl.png"
+  },
+  {
+    "batch": "Winter 2027",
+    "name": "Lucebox",
+    "website": "https://www.lucebox.com/",
+    "profile": "https://www.ycombinator.com/companies/lucebox",
+    "description": "Self-improving inference workstation",
+    "industry": "Consumer",
+    "tags": [
+      "Hardware",
+      "Open Source"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.lucebox.com/",
+    "title": "Lucebox: your local AI workstation for private inference",
+    "h1": [
+      "Your inference\nworkstation.\nY\no\nu\nr\ni\nn\nf\ne\nr\ne\nn\nc\ne\n:\no\nr\nk\n/\nX\n#\nt\n.\n<\n>\n:"
+    ],
+    "navigation": [
+      "PRODUCT\nP\nR\nO\nD\nU\nC\nT\nBUSINESS\nB\nU\nS\nI\nN\nE\nS\n.\nBLOG\nB\nL\nO\n/\nABOUT\nA\nB\nO\nU\nT\n↓\n167.1K\n★\n3K\nORDER NOW\nO\nR\nD\nE\nR\nN\nO\nW",
+      "  Product  Hardware  Engine  System  Platform    Business  Blog  About  ",
+      "",
+      "PRODUCT\nHardware\nPlatform\nSystem\nOrder\nBusiness\nFAQ\nRESEARCH\nEngine\nBlog\nCOMPANY\nAbout\nCareers",
+      "Terms of Service\nPrivacy Policy\nWarranty\nTerms of Sale\nCookie Policy"
+    ],
+    "links": [
+      {
+        "text": "BUSINESS\nB\nU\nS\nI\nN\nE\nS\n.",
+        "href": "/business"
+      },
+      {
+        "text": "BLOG\nB\nL\nO\n/",
+        "href": "/blog"
+      },
+      {
+        "text": "ABOUT\nA\nB\nO\nU\nT",
+        "href": "/about"
+      },
+      {
+        "text": "↓\n167.1K",
+        "href": "https://huggingface.co/Lucebox"
+      },
+      {
+        "text": "★\n3K",
+        "href": "https://github.com/Luce-Org/lucebox"
+      },
+      {
+        "text": "ORDER NOW\nO\nR\nD\nE\nR\nN\nO\nW",
+        "href": "https://shop.lucebox.com/"
+      },
+      {
+        "text": "Hardware",
+        "href": "/hardware"
+      },
+      {
+        "text": "Engine",
+        "href": "/engine"
+      },
+      {
+        "text": "System",
+        "href": "/system"
+      },
+      {
+        "text": "Platform",
+        "href": "/platform"
+      },
+      {
+        "text": "Business",
+        "href": "/business"
+      },
+      {
+        "text": "Blog",
+        "href": "/blog"
+      },
+      {
+        "text": "About",
+        "href": "/about"
+      },
+      {
+        "text": "GitHub 3K",
+        "href": "https://github.com/Luce-Org/lucebox"
+      },
+      {
+        "text": "Hugging Face 167.1K",
+        "href": "https://huggingface.co/Lucebox"
+      },
+      {
+        "text": "Order now",
+        "href": "https://shop.lucebox.com/"
+      },
+      {
+        "text": "Privacy policy",
+        "href": "/privacy"
+      },
+      {
+        "text": "Backed by\nY\nCombinator\nB\na\nc\nk\ne\nd\nb\ny\nY\nC\no\n=\nb\n.\nn\na\n>\n.\n\\",
+        "href": "https://www.ycombinator.com/companies?batch=Winter%202027&query=lucebox"
+      },
+      {
+        "text": "Order now\n→\n*\n#\n>\n/\n#\n*\n<\n+\nX",
+        "href": "https://shop.lucebox.com/"
+      },
+      {
+        "text": "See price and options\n→",
+        "href": "https://shop.lucebox.com/"
+      },
+      {
+        "text": "Check full specs\n→",
+        "href": "/hardware"
+      },
+      {
+        "text": "0\n0xSero\n@0xSero\n\nBest deal without a doubt right now grab it before it’s too late.\n\nWith this you’ll be able to run GLM-Flash/DS4.1-Flash really fast\n\n❤️",
+        "href": "https://x.com/0xSero/status/2106377102295552010"
+      },
+      {
+        "text": "A\nAhmad\n@TheAhmadOsman\n\nI like your stuff so far, keep going",
+        "href": "https://x.com/TheAhmadOsman"
+      },
+      {
+        "text": "C\nCarlo\n@Italianclownz\n\nThis is probably one of the best prices to get into powerful local AI right now. The Lucebox team is dedicated to support and giving you a way to run quality AI in-house for your needs.\n\nBesides being affordable for the compute power you get there is a big community involvement",
+        "href": "https://x.com/Italianclownz/status/2106422477513539865"
+      },
+      {
+        "text": "L\nLotto\n@LottoLabs\n\nThis is very compelling\n\nEspecially with strata type offloading\n\nI’ve been working with midrange bandwidth cards like the P150 and you can get really decent performance\n\nI expect small to mid size moes to rip on this thing",
+        "href": "https://x.com/LottoLabs/status/2106097509890421137"
+      },
+      {
+        "text": "L\nLoktar\n@loktar00\n\nI'm tapped out too many 3090s and Christmas is coming but this is a HECK OF A DEAL.",
+        "href": "https://x.com/loktar00/status/2106061622662087076"
+      },
+      {
+        "text": "DS\nDigital Spaceport\n@gospaceport\n\nGiven the \"new\" Spark size/price news, this looks like a very serious competitor. Especially with it's R9700 Pro included.",
+        "href": "https://x.com/gospaceport/status/2106050921667162123"
+      },
+      {
+        "text": "v\nvitalik.eth\n@VitalikButerin\n\ngithub.com/Luce-Org/lucebox-hub looks promising as a way to run \"dense\" models (eg. Qwen 27B) more efficiently. It's janky, but on my 5090 laptop it seems to be ~2x more tok/s than llama.cpp",
+        "href": "https://x.com/VitalikButerin/status/2059739380785271033"
+      },
+      {
+        "text": "J\nJaro\n@jaro3th\n\nBest deal on any kind of hardware rn\n\nHonestly surprised that they priced it this low\n\nCongrats @pupposandro on the launch\n\n@luceboxai is the way",
+        "href": "https://x.com/jaro3th/status/2106156030099128821"
+      },
+      {
+        "text": "MF\nMarco Franzon\n@mfranz_on\n\nLocal AI lovers this one is for you.\n\nOne of the best AMD setups for hosting your own AI models",
+        "href": "https://x.com/mfranz_on/status/2106045813290066070"
+      },
+      {
+        "text": "Ss\nSudo su\n@sudoingX\n\nthis guy just cracked 134 tok/s on qwen 3.5-27b dense and 73 on new qwen 3.6-27b on a single 3090. open source moves at godspeed in 2026.",
+        "href": "https://x.com/sudoingX/status/2047237421474148676"
+      },
+      {
+        "text": "DC\nDonato Capitella\n@dcapitella\n\nThe Lucebox guys have been cooking!",
+        "href": "https://x.com/dcapitella/status/2106691190657516003"
+      },
+      {
+        "text": "0\n0xSero\n@0xSero\n\nBest deal without a doubt right now grab it before it’s too late.\n\nWith this you’ll be able to run GLM-Flash/DS4.1-Flash really fast\n\n❤️",
+        "href": "https://x.com/0xSero/status/2106377102295552010"
+      },
+      {
+        "text": "A\nAhmad\n@TheAhmadOsman\n\nI like your stuff so far, keep going",
+        "href": "https://x.com/TheAhmadOsman"
+      },
+      {
+        "text": "C\nCarlo\n@Italianclownz\n\nThis is probably one of the best prices to get into powerful local AI right now. The Lucebox team is dedicated to support and giving you a way to run quality AI in-house for your needs.\n\nBesides being affordable for the compute power you get there is a big community involvement",
+        "href": "https://x.com/Italianclownz/status/2106422477513539865"
+      },
+      {
+        "text": "L\nLotto\n@LottoLabs\n\nThis is very compelling\n\nEspecially with strata type offloading\n\nI’ve been working with midrange bandwidth cards like the P150 and you can get really decent performance\n\nI expect small to mid size moes to rip on this thing",
+        "href": "https://x.com/LottoLabs/status/2106097509890421137"
+      },
+      {
+        "text": "L\nLoktar\n@loktar00\n\nI'm tapped out too many 3090s and Christmas is coming but this is a HECK OF A DEAL.",
+        "href": "https://x.com/loktar00/status/2106061622662087076"
+      },
+      {
+        "text": "DS\nDigital Spaceport\n@gospaceport\n\nGiven the \"new\" Spark size/price news, this looks like a very serious competitor. Especially with it's R9700 Pro included.",
+        "href": "https://x.com/gospaceport/status/2106050921667162123"
+      },
+      {
+        "text": "v\nvitalik.eth\n@VitalikButerin\n\ngithub.com/Luce-Org/lucebox-hub looks promising as a way to run \"dense\" models (eg. Qwen 27B) more efficiently. It's janky, but on my 5090 laptop it seems to be ~2x more tok/s than llama.cpp",
+        "href": "https://x.com/VitalikButerin/status/2059739380785271033"
+      },
+      {
+        "text": "J\nJaro\n@jaro3th\n\nBest deal on any kind of hardware rn\n\nHonestly surprised that they priced it this low\n\nCongrats @pupposandro on the launch\n\n@luceboxai is the way",
+        "href": "https://x.com/jaro3th/status/2106156030099128821"
+      },
+      {
+        "text": "MF\nMarco Franzon\n@mfranz_on\n\nLocal AI lovers this one is for you.\n\nOne of the best AMD setups for hosting your own AI models",
+        "href": "https://x.com/mfranz_on/status/2106045813290066070"
+      },
+      {
+        "text": "Ss\nSudo su\n@sudoingX\n\nthis guy just cracked 134 tok/s on qwen 3.5-27b dense and 73 on new qwen 3.6-27b on a single 3090. open source moves at godspeed in 2026.",
+        "href": "https://x.com/sudoingX/status/2047237421474148676"
+      },
+      {
+        "text": "DC\nDonato Capitella\n@dcapitella\n\nThe Lucebox guys have been cooking!",
+        "href": "https://x.com/dcapitella/status/2106691190657516003"
+      },
+      {
+        "text": "Join the community\n↗",
+        "href": "https://discord.gg/XGNsS593HZ"
+      },
+      {
+        "text": "DGX Spark",
+        "href": "https://github.com/emiluzelac/deepseek-v4-flash-0731-on-one-dgx-spark/blob/main/README.md"
+      },
+      {
+        "text": "DeepSeek V4 Flash details\n→",
+        "href": "/blog/deepseek-v4-asymmetric-parallelism"
+      },
+      {
+        "text": "DeepSeek V4.1 Flash details\n→",
+        "href": "/blog/deepseek-v41-lucebox-memory-hierarchy"
+      },
+      {
+        "text": "DGX Spark review, measured\n→",
+        "href": "/compare/dgx-spark"
+      },
+      {
+        "text": "How the engine splits the work\n→",
+        "href": "/engine#split"
+      },
+      {
+        "text": "Built in partnership with",
+        "href": "/engine"
+      },
+      {
+        "text": "See all results\n→",
+        "href": "/engine"
+      },
+      {
+        "text": "See all results→",
+        "href": "/engine"
+      },
+      {
+        "text": "See the system\n→",
+        "href": "/system"
+      },
+      {
+        "text": "OPEN SETUP\n↗",
+        "href": "/setup"
+      },
+      {
+        "text": "See the platform\n→",
+        "href": "/platform"
+      },
+      {
+        "text": "Order now\n→",
+        "href": "https://shop.lucebox.com/"
+      },
+      {
+        "text": "Terms",
+        "href": "/terms-of-sale"
+      },
+      {
+        "text": "Open the configurator\n→",
+        "href": "https://shop.lucebox.com/"
+      },
+      {
+        "text": "128 GB\nIncluded\nFits DeepSeek V4 Flash, 284B",
+        "href": "https://shop.lucebox.com/"
+      },
+      {
+        "text": "192 GB\n+$2,600\nRoom for bigger models and longer context",
+        "href": "https://shop.lucebox.com/?memory=192"
+      }
+    ],
+    "screenshot": "research\\yc-reference-screenshots\\lucebox.png"
+  },
+  {
+    "batch": "Winter 2027",
+    "name": "Xulux",
+    "website": "https://xulux.ai/",
+    "profile": "https://www.ycombinator.com/companies/xulux",
+    "description": "Prepare your devtool for agents",
+    "industry": "B2B",
+    "tags": [
+      "Developer Tools",
+      "Reinforcement Learning",
+      "AI"
+    ],
+    "status": 200,
+    "finalUrl": "https://xulux.ai/",
+    "title": "Xulux — Prepare your devtools for AI agents",
+    "h1": [
+      "Prepare your devtools for AI agents."
+    ],
+    "navigation": [
+      "Blog\nFAQ"
+    ],
+    "links": [
+      {
+        "text": "Blog",
+        "href": "/blogs"
+      },
+      {
+        "text": "FAQ",
+        "href": "#faq"
+      },
+      {
+        "text": "Solve your AX\n↗",
+        "href": "https://calendly.com/service-xulux/30min"
+      },
+      {
+        "text": "Solve your AX\n↗",
+        "href": "https://calendly.com/service-xulux/30min"
+      },
+      {
+        "text": "Explore the case study ↗",
+        "href": "https://xulux.ai/case-studies/assistant-ui"
+      },
+      {
+        "text": "Approval blog — example to update ↗",
+        "href": "https://mastra.ai/blog/tool-approval"
+      },
+      {
+        "text": "Solve your AX\n↗",
+        "href": "https://calendly.com/service-xulux/30min"
+      },
+      {
+        "text": "Research",
+        "href": "/blogs"
+      },
+      {
+        "text": "Customer story",
+        "href": "/case-studies/assistant-ui"
+      },
+      {
+        "text": "Contact",
+        "href": "https://calendly.com/service-xulux/30min"
+      }
+    ],
+    "screenshot": "research\\yc-reference-screenshots\\xulux.png"
+  },
+  {
+    "batch": "Fall 2026",
+    "name": "Tilo",
+    "website": "https://tilo.so",
+    "profile": "https://www.ycombinator.com/companies/tilo",
+    "description": "The Microsoft of the AI era: the operating system for AI agents.",
+    "industry": "B2B",
+    "tags": [
+      "Developer Tools",
+      "Open Source",
+      "Infrastructure",
+      "AI"
+    ],
+    "status": 200,
+    "finalUrl": "https://tilo.so/",
+    "title": "tilo — the AI-native operating system for agents and people",
+    "h1": [
+      "tilo"
+    ],
+    "navigation": [
+      "BLOG\nABOUT\nOS\nOPEN NOW ↗",
+      "DOCS\nSOURCE ↗\nFOUNDERS@TILO.SO\nRSS"
+    ],
+    "links": [
+      {
+        "text": "BLOG",
+        "href": "/blog"
+      },
+      {
+        "text": "ABOUT",
+        "href": "/about"
+      },
+      {
+        "text": "OS",
+        "href": "/os"
+      },
+      {
+        "text": "OPEN NOW ↗",
+        "href": "https://tilo.coffee"
+      },
+      {
+        "text": "Open in a separate tab ↗",
+        "href": null
+      },
+      {
+        "text": "Open separately ↗",
+        "href": null
+      },
+      {
+        "text": "Xaver",
+        "href": "/about#xaver"
+      },
+      {
+        "text": "Quinten",
+        "href": "/about#quinten"
+      },
+      {
+        "text": "tilo.coffee ↗",
+        "href": "https://tilo.coffee"
+      },
+      {
+        "text": "more info",
+        "href": "/os"
+      },
+      {
+        "text": "Essays & notes",
+        "href": "/blog"
+      },
+      {
+        "text": "App SDK",
+        "href": "/docs"
+      },
+      {
+        "text": "code.tilo.so/tilo/tilo ↗",
+        "href": "https://code.tilo.so/tilo/tilo"
+      },
+      {
+        "text": "founders@tilo.so",
+        "href": "mailto:founders@tilo.so"
+      },
+      {
+        "text": "Backed by Y Combinator",
+        "href": "https://www.ycombinator.com/companies/tilo"
+      },
+      {
+        "text": "Automerge",
+        "href": "https://automerge.org/"
+      },
+      {
+        "text": "iroh",
+        "href": "https://www.iroh.computer/"
+      },
+      {
+        "text": "Smithay",
+        "href": "https://github.com/Smithay/smithay"
+      },
+      {
+        "text": "Vello",
+        "href": "https://github.com/linebender/vello"
+      },
+      {
+        "text": "wgpu",
+        "href": "https://wgpu.rs/"
+      },
+      {
+        "text": "Taffy",
+        "href": "https://github.com/DioxusLabs/taffy"
+      },
+      {
+        "text": "cosmic-text",
+        "href": "https://github.com/pop-os/cosmic-text"
+      },
+      {
+        "text": "AccessKit",
+        "href": "https://accesskit.dev/"
+      },
+      {
+        "text": "Rust",
+        "href": "https://www.rust-lang.org/"
+      },
+      {
+        "text": "PipeWire",
+        "href": "https://pipewire.org/"
+      },
+      {
+        "text": "bubblewrap",
+        "href": "https://github.com/containers/bubblewrap"
+      },
+      {
+        "text": "Landlock",
+        "href": "https://landlock.io/"
+      },
+      {
+        "text": "seccomp",
+        "href": "https://man7.org/linux/man-pages/man2/seccomp.2.html"
+      },
+      {
+        "text": "bootc",
+        "href": "https://github.com/bootc-dev/bootc"
+      },
+      {
+        "text": "Fedora",
+        "href": "https://fedoraproject.org/"
+      },
+      {
+        "text": "DOCS",
+        "href": "/docs"
+      },
+      {
+        "text": "SOURCE ↗",
+        "href": "https://code.tilo.so/tilo/tilo"
+      },
+      {
+        "text": "FOUNDERS@TILO.SO",
+        "href": "mailto:founders@tilo.so"
+      },
+      {
+        "text": "RSS",
+        "href": "/rss.xml"
+      }
+    ],
+    "screenshot": "research\\yc-reference-screenshots\\tilo.png"
+  },
+  {
+    "batch": "Fall 2026",
+    "name": "Munito AI",
+    "website": "https://munito.ai",
+    "profile": "https://www.ycombinator.com/companies/munito-ai",
+    "description": "Open-model inference provider for Europe, private by default.",
+    "industry": "B2B",
+    "tags": [
+      "Enterprise",
+      "Infrastructure",
+      "AI"
+    ],
+    "status": 200,
+    "finalUrl": "https://munito.ai/",
+    "title": "EU LLM inference API · Open models · Munito AI",
+    "h1": [
+      "Open-model AI cloud\nfor Europe."
+    ],
+    "navigation": [
+      "Cloud\nSolutions\nEnterprise\nPricing\nLearn\nBlog",
+      "PLATFORM\n\nConsole\nInference\nSandboxes\nCloud agents\nEnterprise\nPricing\nDocumentation\nModels\nAPI reference\nChangelog\n\nINDUSTRIES\n\nCritical industries\nFinancial services\nBanking and DORA\nLegal\nHealthcare\nManufacturing\nPublic sector and defence\n\nUSE CASES\n\nAI-powered applications\nAgents\nDocument AI\nKnowledge search\nCustomer support\nCoding agents\nCloud computers\nRL environments\nSecurity research\n\nINTEGRATIONS\n\nClaude Code\nCodex\nOpenCode\nHermes Agent\npi\nOpenClaw\nDeepSeek Harness\nPrime Agent\n\nRESOURCES\n\nBlog\nQuickstart\nSecurity review\nOpen models in Europe\nGDPR and EU data residency\nZero data retention\nPDF to Markdown OCR API\nOpenAI-compatible API\nFAQ\n\nCOMPARE\n\nPrices compared\nNebius vs Munito AI\nScaleway vs Munito AI\nMistral AI vs Munito AI\nOVHcloud vs Munito AI\nBlade vs Munito AI\nTogether AI vs Munito AI\nFireworks AI vs Munito AI\nHelmcode vs Munito AI\n\nCOMPANY\n\nTrust center\nBrand kit\nSupport\nTerms\nPrivacy\nLegal notice"
+    ],
+    "links": [
+      {
+        "text": "NEW\nCLOUD AGENTS",
+        "href": "/cloud-agents"
+      },
+      {
+        "text": "Skip to content",
+        "href": "#main"
+      },
+      {
+        "text": "Enterprise",
+        "href": "/enterprise"
+      },
+      {
+        "text": "Pricing",
+        "href": "/pricing"
+      },
+      {
+        "text": "Blog",
+        "href": "/blog"
+      },
+      {
+        "text": "Sign in",
+        "href": "https://console.munito.ai/login"
+      },
+      {
+        "text": "Get started",
+        "href": "https://console.munito.ai/registration"
+      },
+      {
+        "text": "Get started",
+        "href": "https://console.munito.ai/registration"
+      },
+      {
+        "text": "Talk to an engineer",
+        "href": "/contact"
+      },
+      {
+        "text": "Explore Enterprise",
+        "href": "/enterprise"
+      },
+      {
+        "text": "Zero data retention",
+        "href": "https://trust.munito.ai/"
+      },
+      {
+        "text": "DPA included",
+        "href": "https://legal.munito.ai/dpa"
+      },
+      {
+        "text": "No model training",
+        "href": "https://legal.munito.ai/privacy#inference-content-and-your-region"
+      },
+      {
+        "text": "ISO 27001 in progress",
+        "href": "https://trust.munito.ai/"
+      },
+      {
+        "text": "SOC 2 in progress",
+        "href": "https://trust.munito.ai/"
+      },
+      {
+        "text": "AI natives\n\nWin the deal without a second stack.\n\nExplore for AI natives",
+        "href": "/enterprise#startups"
+      },
+      {
+        "text": "Critical industries\n\nKeep the promise you made your supervisor.\n\nExplore for critical industries",
+        "href": "/enterprise#regulated"
+      },
+      {
+        "text": "Industrial leaders\n\nOne platform for many teams.\n\nExplore for industrial leaders",
+        "href": "/enterprise#groups"
+      },
+      {
+        "text": "Delivery partners\n\nName your infrastructure in the tender.\n\nExplore for delivery partners",
+        "href": "/enterprise#partners"
+      },
+      {
+        "text": "Send your first request",
+        "href": "https://docs.munito.ai/quickstart"
+      },
+      {
+        "text": "Inference",
+        "href": "https://docs.munito.ai/quickstart"
+      },
+      {
+        "text": "Agents",
+        "href": "https://docs.munito.ai/agents/claude-code"
+      },
+      {
+        "text": "Sandboxes",
+        "href": "https://docs.munito.ai/sandboxes"
+      },
+      {
+        "text": "MCP server",
+        "href": "https://docs.munito.ai/mcp"
+      },
+      {
+        "text": "Explore enterprise security",
+        "href": "/enterprise#security"
+      },
+      {
+        "text": "Console",
+        "href": "https://console.munito.ai/"
+      },
+      {
+        "text": "Inference",
+        "href": "/inference"
+      },
+      {
+        "text": "Sandboxes",
+        "href": "/sandboxes"
+      },
+      {
+        "text": "Cloud agents",
+        "href": "/cloud-agents"
+      },
+      {
+        "text": "Enterprise",
+        "href": "/enterprise"
+      },
+      {
+        "text": "Pricing",
+        "href": "/pricing"
+      },
+      {
+        "text": "Documentation",
+        "href": "https://docs.munito.ai/"
+      },
+      {
+        "text": "Models",
+        "href": "https://docs.munito.ai/models"
+      },
+      {
+        "text": "API reference",
+        "href": "https://docs.munito.ai/api"
+      },
+      {
+        "text": "Changelog",
+        "href": "https://docs.munito.ai/changelog"
+      },
+      {
+        "text": "Critical industries",
+        "href": "/enterprise#regulated"
+      },
+      {
+        "text": "Financial services",
+        "href": "/solutions/fintech"
+      },
+      {
+        "text": "Banking and DORA",
+        "href": "/solutions/dora"
+      },
+      {
+        "text": "Legal",
+        "href": "/solutions/legal"
+      },
+      {
+        "text": "Healthcare",
+        "href": "/solutions/healthcare"
+      },
+      {
+        "text": "Manufacturing",
+        "href": "/solutions/manufacturing"
+      },
+      {
+        "text": "Public sector and defence",
+        "href": "/solutions/public-sector"
+      },
+      {
+        "text": "AI-powered applications",
+        "href": "/inference"
+      },
+      {
+        "text": "Agents",
+        "href": "/solutions/agents"
+      },
+      {
+        "text": "Document AI",
+        "href": "/solutions/document-ai"
+      },
+      {
+        "text": "Knowledge search",
+        "href": "/solutions/knowledge-search"
+      },
+      {
+        "text": "Customer support",
+        "href": "/solutions/customer-support"
+      },
+      {
+        "text": "Coding agents",
+        "href": "/solutions/coding-agents"
+      },
+      {
+        "text": "Cloud computers",
+        "href": "/sandboxes"
+      },
+      {
+        "text": "RL environments",
+        "href": "/solutions/rl-environments"
+      },
+      {
+        "text": "Security research",
+        "href": "/solutions/security-research"
+      },
+      {
+        "text": "Claude Code",
+        "href": "https://docs.munito.ai/agents/claude-code"
+      },
+      {
+        "text": "Codex",
+        "href": "https://docs.munito.ai/agents/codex"
+      },
+      {
+        "text": "OpenCode",
+        "href": "https://docs.munito.ai/agents/opencode"
+      },
+      {
+        "text": "Hermes Agent",
+        "href": "https://docs.munito.ai/agents/hermes"
+      },
+      {
+        "text": "pi",
+        "href": "https://docs.munito.ai/agents/pi"
+      },
+      {
+        "text": "OpenClaw",
+        "href": "https://docs.munito.ai/agents/openclaw"
+      },
+      {
+        "text": "DeepSeek Harness",
+        "href": "https://docs.munito.ai/agents/deepseek-harness"
+      },
+      {
+        "text": "Prime Agent",
+        "href": "https://docs.munito.ai/agents/prime-agent"
+      },
+      {
+        "text": "Blog",
+        "href": "/blog"
+      }
+    ],
+    "screenshot": "research\\yc-reference-screenshots\\munito-ai.png"
+  },
+  {
+    "batch": "Fall 2026",
+    "name": "Boat",
+    "website": "https://boat.dev",
+    "profile": "https://www.ycombinator.com/companies/boat",
+    "description": "The best cloud VMs for billions of agents",
+    "industry": "B2B",
+    "tags": [
+      "Developer Tools",
+      "Cloud Computing"
+    ],
+    "status": 200,
+    "finalUrl": "https://boat.dev/",
+    "title": "boat: Cheapest, Most Powerful Sandboxes for Agents",
+    "h1": [
+      "Most powerful & affordable\ncloud VMs for agents"
+    ],
+    "navigation": [
+      "Docs\nDashboard",
+      "Compare boat\nvs E2B\nvs Daytona\nvs Modal\nvs Vercel Sandbox\nvs Blaxel\nvs Runloop\nvs Tensorlake\nvs exe.dev\nvs Cloudflare Sandbox\nvs Agent 37\nAll comparisons"
+    ],
+    "links": [
+      {
+        "text": "https://docs.boat.dev/pricing",
+        "href": "https://docs.boat.dev/pricing"
+      },
+      {
+        "text": "https://boat.dev/compare",
+        "href": "https://boat.dev/compare"
+      },
+      {
+        "text": "https://docs.boat.dev/api/v1",
+        "href": "https://docs.boat.dev/api/v1"
+      },
+      {
+        "text": "https://docs.boat.dev/sdks/overview",
+        "href": "https://docs.boat.dev/sdks/overview"
+      },
+      {
+        "text": "https://docs.boat.dev/limits",
+        "href": "https://docs.boat.dev/limits"
+      },
+      {
+        "text": "https://docs.boat.dev/llms.txt",
+        "href": "https://docs.boat.dev/llms.txt"
+      },
+      {
+        "text": "https://boat.dev/compare",
+        "href": "https://boat.dev/compare"
+      },
+      {
+        "text": "https://boat.dev",
+        "href": "https://boat.dev"
+      },
+      {
+        "text": "Docs",
+        "href": "https://docs.boat.dev"
+      },
+      {
+        "text": "Dashboard",
+        "href": "https://boat.dev/dashboard"
+      },
+      {
+        "text": "Backed by Y Combinator",
+        "href": "https://www.ycombinator.com/companies/boat"
+      },
+      {
+        "text": "API",
+        "href": "https://docs.boat.dev/api/v1"
+      },
+      {
+        "text": "SDKs",
+        "href": "https://docs.boat.dev/sdks/overview"
+      },
+      {
+        "text": "StarSling results",
+        "href": "https://github.com/starslingdev/hpc-sandbox-benchmarks/blob/297198a96ee827df5edcd918bd37b949526cfe20/LEADERBOARD.md"
+      },
+      {
+        "text": "Pricing docs",
+        "href": "https://docs.boat.dev/pricing"
+      },
+      {
+        "text": "More use cases & features on Battleships",
+        "href": "https://battleships.dev"
+      },
+      {
+        "text": "Theo Browne",
+        "href": "https://t3.gg"
+      },
+      {
+        "text": "t3.gg",
+        "href": "https://t3.gg"
+      },
+      {
+        "text": "t3.gg",
+        "href": "https://t3.gg"
+      },
+      {
+        "text": "Tella",
+        "href": "https://tella.tv"
+      },
+      {
+        "text": "Context.dev",
+        "href": "https://context.dev"
+      },
+      {
+        "text": "Squad",
+        "href": "https://squad.so"
+      },
+      {
+        "text": "Rakazo",
+        "href": "https://rakazo.com"
+      },
+      {
+        "text": "Morph",
+        "href": "https://www.morphllm.com"
+      },
+      {
+        "text": "Oasis",
+        "href": "https://joinoasis.com"
+      },
+      {
+        "text": "Olam Labs",
+        "href": "https://olamlabs.ai"
+      },
+      {
+        "text": "Read the docs",
+        "href": "https://docs.boat.dev"
+      },
+      {
+        "text": "Discord",
+        "href": "https://discord.com/invite/Y3TFTmE89g"
+      },
+      {
+        "text": "X",
+        "href": "https://x.com/boatdotdev"
+      },
+      {
+        "text": "Blog",
+        "href": "/blog"
+      },
+      {
+        "text": "Docs",
+        "href": "https://docs.boat.dev"
+      },
+      {
+        "text": "Status",
+        "href": "https://status.ascii.dev"
+      },
+      {
+        "text": "Compare",
+        "href": "/compare"
+      },
+      {
+        "text": "Terms",
+        "href": "/terms"
+      },
+      {
+        "text": "Privacy Policy",
+        "href": "/privacy"
+      },
+      {
+        "text": "Security",
+        "href": "https://docs.boat.dev/security"
+      },
+      {
+        "text": "Compliance",
+        "href": "https://docs.boat.dev/compliance"
+      },
+      {
+        "text": "vs E2B",
+        "href": "/compare/boat-vs-e2b"
+      },
+      {
+        "text": "vs Daytona",
+        "href": "/compare/boat-vs-daytona"
+      },
+      {
+        "text": "vs Modal",
+        "href": "/compare/boat-vs-modal"
+      },
+      {
+        "text": "vs Vercel Sandbox",
+        "href": "/compare/boat-vs-vercel-sandbox"
+      },
+      {
+        "text": "vs Blaxel",
+        "href": "/compare/boat-vs-blaxel"
+      },
+      {
+        "text": "vs Runloop",
+        "href": "/compare/boat-vs-runloop"
+      },
+      {
+        "text": "vs Tensorlake",
+        "href": "/compare/boat-vs-tensorlake"
+      },
+      {
+        "text": "vs exe.dev",
+        "href": "/compare/boat-vs-exe-dev"
+      },
+      {
+        "text": "vs Cloudflare Sandbox",
+        "href": "/compare/boat-vs-cloudflare-sandbox"
+      },
+      {
+        "text": "vs Agent 37",
+        "href": "/compare/boat-vs-agent-37"
+      },
+      {
+        "text": "All comparisons",
+        "href": "/compare#one-by-one"
+      },
+      {
+        "text": "0:docs",
+        "href": "https://docs.boat.dev"
+      },
+      {
+        "text": "1:api",
+        "href": "https://docs.boat.dev/api/v1"
+      },
+      {
+        "text": "2:status",
+        "href": "https://status.ascii.dev"
+      },
+      {
+        "text": "3:discord",
+        "href": "https://discord.com/invite/Y3TFTmE89g"
+      }
+    ],
+    "screenshot": "research\\yc-reference-screenshots\\boat.png"
+  },
+  {
+    "batch": "Fall 2026",
+    "name": "Caveman",
+    "website": "https://caveman.so",
+    "profile": "https://www.ycombinator.com/companies/caveman",
+    "description": "Infrastructure for efficient AI ",
+    "industry": "B2B",
+    "tags": [
+      "Developer Tools",
+      "Open Source",
+      "Infrastructure",
+      "AI"
+    ],
+    "status": 200,
+    "finalUrl": "https://caveman.so/",
+    "title": "Caveman | The most efficient coding agent",
+    "h1": [
+      "Caveman Code. The most efficient coding agent."
+    ],
+    "navigation": [
+      "Code\nCloud\nPricing\nDocs",
+      "Code Cloud Pricing Docs Sign in Use Caveman Code 122k stars on GitHub ",
+      "ANALYTICS\nTRACES\nTEAM\nIMPROVEMENTS\nEVALS"
+    ],
+    "links": [
+      {
+        "text": "New\nCaveman Code, the most efficient coding agent: 21% less than Codex on Terminal-Bench 4, 76% less than Claude Code on work across connected apps.\nRead the launch post",
+        "href": "/news/introducing-caveman-code"
+      },
+      {
+        "text": "Caveman",
+        "href": "/"
+      },
+      {
+        "text": "Code",
+        "href": "/code"
+      },
+      {
+        "text": "Cloud",
+        "href": "/cloud"
+      },
+      {
+        "text": "Pricing",
+        "href": "/pricing"
+      },
+      {
+        "text": "Docs",
+        "href": "https://docs.caveman.so"
+      },
+      {
+        "text": "122k",
+        "href": "https://github.com/JuliusBrussee/caveman"
+      },
+      {
+        "text": "Sign in",
+        "href": "https://app.caveman.so/login?next=%2Fcode%2F"
+      },
+      {
+        "text": "Use Caveman Code",
+        "href": "https://app.caveman.so/signup?next=%2Fcode%2F"
+      },
+      {
+        "text": "Code",
+        "href": "/code"
+      },
+      {
+        "text": "Cloud",
+        "href": "/cloud"
+      },
+      {
+        "text": "Pricing",
+        "href": "/pricing"
+      },
+      {
+        "text": "Docs",
+        "href": "https://docs.caveman.so"
+      },
+      {
+        "text": "Sign in",
+        "href": "https://app.caveman.so/login?next=%2Fcode%2F"
+      },
+      {
+        "text": "Use Caveman Code",
+        "href": "https://app.caveman.so/signup?next=%2Fcode%2F"
+      },
+      {
+        "text": "122k stars on GitHub",
+        "href": "https://github.com/JuliusBrussee/caveman"
+      },
+      {
+        "text": "From the team that made agents talk like cavemen\n122k stars\n#1 on Hacker News",
+        "href": "https://github.com/JuliusBrussee/caveman"
+      },
+      {
+        "text": "Download free for Mac",
+        "href": "/download"
+      },
+      {
+        "text": "Use on web",
+        "href": "https://app.caveman.so/signup?next=%2Fcode%2F"
+      },
+      {
+        "text": "See the benchmarks",
+        "href": "#benchmarks"
+      },
+      {
+        "text": "Same model, smaller bill\ncost\n\nGPT-6.1 Sol · Terminal-Bench 4\n21% less\n\nCodex\n$1.52\nCaveman Code\n$1.21\n\nClaude Opus 5.5 · Three working days\n76% less\n\nClaude Code\n$7.65\nCaveman Code\n$1.83",
+        "href": "#benchmarks"
+      },
+      {
+        "text": "Caveman CodeThe coding agentEvery agent you use in one window, with a Chief to run them. Free on the subscriptions and keys you already have.",
+        "href": "#code"
+      },
+      {
+        "text": "BenchmarksSame model, smaller billSame model, smaller billcostGPT-6.1 Sol · Terminal-Bench 421% lessCodex$1.52Caveman Code$1.21Claude Opus 5.5 · Three working days76% lessClaude Code$7.65Caveman Code$1.8321% less than Codex on Terminal-Bench 4, 76% less than Claude Code on work across connected apps.",
+        "href": "#benchmarks"
+      },
+      {
+        "text": "Caveman CloudWhere it runsSee and control every agent. Coming soon: deploy the software factories you build with Caveman Code.",
+        "href": "#cloud"
+      },
+      {
+        "text": "Caveman Code\nThe coding agent\nEvery agent you use in one window, with a Chief to run them. Free on the subscriptions and keys you already have.",
+        "href": "#code"
+      },
+      {
+        "text": "Benchmarks\nSame model, smaller bill\n21% less than Codex on Terminal-Bench 4, 76% less than Claude Code on work across connected apps.",
+        "href": "#benchmarks"
+      },
+      {
+        "text": "Caveman Cloud\nWhere it runs\nSee and control every agent. Coming soon: deploy the software factories you build with Caveman Code.",
+        "href": "#cloud"
+      },
+      {
+        "text": "121,674 stars on GitHub →",
+        "href": "https://github.com/JuliusBrussee/caveman/stargazers"
+      },
+      {
+        "text": "Read the coverage",
+        "href": "/press"
+      },
+      {
+        "text": "Media",
+        "href": "https://www.404media.co/companies-are-making-claude-and-codex-talk-like-cavemen-to-stop-ais-soaring-costs/"
+      },
+      {
+        "text": "BNR\nNieuwsradio",
+        "href": "https://www.bnr.nl/nieuws/tech-innovatie/10601387/nederlandse-student-19-doet-ai-bedrijven-versteld-staan-niemand-dacht-aan-deze-simpele-oplossing"
+      },
+      {
+        "text": "Hackaday",
+        "href": "https://hackaday.com/2026/04/06/so-expensive-a-caveman-can-do-it/"
+      },
+      {
+        "text": "All of Caveman Code",
+        "href": "/code"
+      },
+      {
+        "text": "The five runs and how we measured",
+        "href": "/code#benchmarks"
+      },
+      {
+        "text": "See full pricing",
+        "href": "/pricing"
+      },
+      {
+        "text": "Get Max $100",
+        "href": "https://app.caveman.so/signup?next=%2Fcode%2F"
+      },
+      {
+        "text": "All of Caveman Cloud",
+        "href": "/cloud"
+      },
+      {
+        "text": "Sign up with Google",
+        "href": "https://app.caveman.so/signup?next=%2Fcode%2F"
+      },
+      {
+        "text": "Try the demo",
+        "href": "/demo"
+      },
+      {
+        "text": "Open in the demo",
+        "href": "/demo?view=%2Fspend"
+      },
+      {
+        "text": "Open in the demo",
+        "href": "/demo?view=%2Ftraces"
+      },
+      {
+        "text": "Open in the demo",
+        "href": "/demo?view=%2Fdev%2Fanalytics"
+      },
+      {
+        "text": "Open in the demo",
+        "href": "/demo?view=%2Foptimization"
+      },
+      {
+        "text": "Open in the demo",
+        "href": "/demo?view=%2Fevals%2Fworkbenches%2Feval-0"
+      },
+      {
+        "text": "Open governance in the demo",
+        "href": "/demo?view=%2Fgovernance"
+      },
+      {
+        "text": "122k",
+        "href": "https://github.com/JuliusBrussee/caveman"
+      },
+      {
+        "text": "904 points",
+        "href": "https://news.ycombinator.com/item?id=47647455"
+      },
+      {
+        "text": "What the Caveman CLI saves",
+        "href": "/caveman"
+      },
+      {
+        "text": "122k",
+        "href": "https://github.com/JuliusBrussee/caveman"
+      },
+      {
+        "text": "Docs",
+        "href": "https://docs.caveman.so"
+      },
+      {
+        "text": "Download free for Mac",
+        "href": "/download"
+      },
+      {
+        "text": "Use on web",
+        "href": "https://app.caveman.so/signup?next=%2Fcode%2F"
+      },
+      {
+        "text": "FEATURED ON\nProduct Hunt",
+        "href": "https://www.producthunt.com/products/caveman-claude-code-skill-plugin?utm_source=badge-featured&utm_medium=badge"
+      },
+      {
+        "text": "Caveman Code",
+        "href": "/code"
+      },
+      {
+        "text": "Benchmarks",
+        "href": "/code#benchmarks"
+      },
+      {
+        "text": "The app",
+        "href": "/code#app"
+      },
+      {
+        "text": "Review",
+        "href": "/code#review"
+      },
+      {
+        "text": "Use Caveman Code",
+        "href": "https://app.caveman.so/signup?next=%2Fcode%2F"
+      },
+      {
+        "text": "Caveman CLI",
+        "href": "/caveman"
+      },
+      {
+        "text": "Model routing",
+        "href": "/router"
+      }
+    ],
+    "screenshot": "research\\yc-reference-screenshots\\caveman.png"
+  },
+  {
+    "batch": "Fall 2026",
+    "name": "Terse",
+    "website": "https://www.useterse.ai/",
+    "profile": "https://www.ycombinator.com/companies/useterse",
+    "description": "Durable state for AI agents",
+    "industry": "B2B",
+    "tags": [
+      "API",
+      "Infrastructure",
+      "AI"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.useterse.ai/",
+    "title": "Terse — Durable Agent Infrastructure",
+    "h1": [
+      "Real time state\n for multiplayer apps."
+    ],
+    "navigation": [
+      "Docs\nExamples\nSelf-host\nPricing\n372\nConsole"
+    ],
+    "links": [
+      {
+        "text": "Docs",
+        "href": "https://docs.useterse.ai"
+      },
+      {
+        "text": "Examples",
+        "href": "/examples"
+      },
+      {
+        "text": "Self-host",
+        "href": "https://github.com/TerseAI/durable-actors/blob/main/docs/self-hosting.md"
+      },
+      {
+        "text": "Pricing",
+        "href": "/pricing"
+      },
+      {
+        "text": "372",
+        "href": "https://github.com/TerseAI/durable-actors"
+      },
+      {
+        "text": "Console",
+        "href": "https://app.useterse.ai"
+      },
+      {
+        "text": "Claude CodeOpens in your terminalOpen",
+        "href": "claude-cli://open?q=Run%20curl%20-fsSL%20https%3A%2F%2Fdocs.useterse.ai%2Fquickstart.md%20and%20follow%20every%20step.%20Consider%20setting%20the%20--no-browser%20setting%20if%20the%20user%20prefers%20using%20in-harness%20browsers."
+      },
+      {
+        "text": "CodexOpens in the Codex appOpen",
+        "href": "codex://new?prompt=Run%20curl%20-fsSL%20https%3A%2F%2Fdocs.useterse.ai%2Fquickstart.md%20and%20follow%20every%20step.%20Consider%20setting%20the%20--no-browser%20setting%20if%20the%20user%20prefers%20using%20in-harness%20browsers."
+      },
+      {
+        "text": "CursorOpens in the Cursor agentOpen",
+        "href": "cursor://anysphere.cursor-deeplink/prompt?text=Run%20curl%20-fsSL%20https%3A%2F%2Fdocs.useterse.ai%2Fquickstart.md%20and%20follow%20every%20step.%20Consider%20setting%20the%20--no-browser%20setting%20if%20the%20user%20prefers%20using%20in-harness%20browsers."
+      },
+      {
+        "text": "Read the quickstart →",
+        "href": "https://docs.useterse.ai/quickstart"
+      },
+      {
+        "text": "Read the TypeScript guide →",
+        "href": "https://docs.useterse.ai/reference/typescript-sdk"
+      },
+      {
+        "text": "Open the live counter ↗",
+        "href": "https://demo.useterse.ai"
+      },
+      {
+        "text": "Get started →",
+        "href": "https://docs.useterse.ai/quickstart"
+      },
+      {
+        "text": "Try the counter demo",
+        "href": "https://demo.useterse.ai"
+      },
+      {
+        "text": "founders@useterse.ai",
+        "href": "mailto:founders@useterse.ai"
+      },
+      {
+        "text": "Durable Actors",
+        "href": "https://github.com/TerseAI/durable-actors"
+      },
+      {
+        "text": "Terse Cloud",
+        "href": "https://app.useterse.ai"
+      },
+      {
+        "text": "Pricing",
+        "href": "/pricing"
+      },
+      {
+        "text": "Self-host",
+        "href": "https://github.com/TerseAI/durable-actors/blob/main/docs/self-hosting.md"
+      },
+      {
+        "text": "Quickstart",
+        "href": "https://docs.useterse.ai/quickstart"
+      },
+      {
+        "text": "Docs",
+        "href": "https://docs.useterse.ai"
+      },
+      {
+        "text": "TypeScript guide",
+        "href": "https://docs.useterse.ai/reference/typescript-sdk"
+      },
+      {
+        "text": "Examples",
+        "href": "/examples"
+      },
+      {
+        "text": "Counter demo",
+        "href": "https://demo.useterse.ai"
+      },
+      {
+        "text": "Terse vs Cloudflare",
+        "href": "/blog/terse-vs-cloudflare-durable-objects"
+      },
+      {
+        "text": "Terse vs Rivet",
+        "href": "/blog/terse-vs-rivet-actors"
+      },
+      {
+        "text": "GitHub",
+        "href": "https://github.com/TerseAI/durable-actors"
+      },
+      {
+        "text": "Privacy",
+        "href": "/privacy"
+      },
+      {
+        "text": "Terms",
+        "href": "/terms"
+      }
+    ],
+    "screenshot": "research\\yc-reference-screenshots\\useterse.png"
+  },
+  {
+    "batch": "Fall 2026",
+    "name": "Letter",
+    "website": "https://letter.dev",
+    "profile": "https://www.ycombinator.com/companies/letter-dev",
+    "description": "The coding agent and IDE for the agentic internet",
+    "industry": "B2B",
+    "tags": [
+      "Developer Tools",
+      "SaaS",
+      "Web Development"
+    ],
+    "status": 200,
+    "finalUrl": "https://letter.dev/",
+    "title": "Introducing Letterpress-1 · Letter",
+    "h1": [
+      "The coding agent for the\nwebsite, not the webapp."
+    ],
+    "navigation": [
+      "Sign in",
+      "Showcase\nPricing\nThesis\nSign in",
+      "Showcase\nPricing\n⌘L\nThesis\nagents.md\nAPI"
+    ],
+    "links": [
+      {
+        "text": "Sign in",
+        "href": "https://app.letterstory.com/"
+      },
+      {
+        "text": "Showcase",
+        "href": "/showcase"
+      },
+      {
+        "text": "Pricing",
+        "href": "/pricing"
+      },
+      {
+        "text": "Thesis",
+        "href": "https://letter.company"
+      },
+      {
+        "text": "Sign in",
+        "href": "https://app.letterstory.com/"
+      },
+      {
+        "text": "Start onboarding",
+        "href": "/start"
+      },
+      {
+        "text": "Start onboarding",
+        "href": "/start"
+      },
+      {
+        "text": "Start onboarding",
+        "href": "/start"
+      },
+      {
+        "text": "See showcase",
+        "href": "/showcase"
+      },
+      {
+        "text": "Showcase",
+        "href": "/showcase"
+      },
+      {
+        "text": "Pricing",
+        "href": "/pricing"
+      },
+      {
+        "text": "⌘L",
+        "href": "/edit"
+      },
+      {
+        "text": "Thesis",
+        "href": "https://letter.company"
+      },
+      {
+        "text": "agents.md",
+        "href": "/agents.md"
+      },
+      {
+        "text": "API",
+        "href": "https://app.letterstory.com/docs/api"
+      },
+      {
+        "text": "https://lettervisit.com/transact/letter.dev",
+        "href": "https://lettervisit.com/transact/letter.dev"
+      }
+    ],
+    "screenshot": "research\\yc-reference-screenshots\\letter-dev.png"
+  },
+  {
+    "batch": "Fall 2026",
+    "name": "Plover Labs",
+    "website": "https://ploverlabs.ai/",
+    "profile": "https://www.ycombinator.com/companies/plover-labs",
+    "description": "Enable enterprises to ship agent code without human review",
+    "industry": "B2B",
+    "tags": [
+      "Developer Tools",
+      "B2B",
+      "Enterprise",
+      "Enterprise Software",
+      "AI"
+    ],
+    "status": 200,
+    "finalUrl": "https://ploverlabs.ai/",
+    "title": "Plover Labs",
+    "h1": [
+      "PLOVER LABS"
+    ],
+    "navigation": [],
+    "links": [
+      {
+        "text": "research@ploverlabs.ai",
+        "href": "mailto:research@ploverlabs.ai"
+      }
+    ],
+    "screenshot": "research\\yc-reference-screenshots\\plover-labs.png"
+  },
+  {
+    "batch": "Fall 2026",
+    "name": "Ageospatial",
+    "website": "https://ageospatial.com/",
+    "profile": "https://www.ycombinator.com/companies/ageospatial",
+    "description": "Physical intelligence for every decision with Geospatial AI.",
+    "industry": "Fintech",
+    "tags": [
+      "Computer Vision",
+      "Insurance",
+      "AI"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.ageospatial.com/",
+    "title": "Physical intelligence for every decision.",
+    "h1": [
+      "Physical\n intelligence\nfor\n every\n decision\n."
+    ],
+    "navigation": [
+      ""
+    ],
+    "links": [
+      {
+        "text": "Skip to main content",
+        "href": "#main"
+      },
+      {
+        "text": "BOOK DEMO",
+        "href": "https://calendar.app.google/Wu8jpCqFdxYKs2Vp6"
+      },
+      {
+        "text": "AXA",
+        "href": "https://www.axa.com"
+      },
+      {
+        "text": "DIE MOBILIAR",
+        "href": "https://www.mobiliar.ch"
+      },
+      {
+        "text": "FEDERAL OFFICE OF TOPOGRAPHY (SWISSTOPO)",
+        "href": "https://www.swisstopo.admin.ch/en"
+      },
+      {
+        "text": "SWISS FEDERAL DEPARTMENT OF FOREIGN AFFAIRS",
+        "href": "https://www.fdfa.admin.ch/en"
+      },
+      {
+        "text": "REPUBLIC AND CANTON OF GENEVA (SITG)",
+        "href": "https://www.ge.ch"
+      },
+      {
+        "text": "CANTON OF BERN",
+        "href": "https://www.be.ch"
+      },
+      {
+        "text": "CANTON OF VALAIS",
+        "href": "https://www.vs.ch"
+      },
+      {
+        "text": "GEONEON",
+        "href": "https://www.geoneon.com"
+      },
+      {
+        "text": "PEOPLE IN NEED",
+        "href": "https://www.peopleinneed.net"
+      },
+      {
+        "text": "4 EARTH INTELLIGENCE",
+        "href": "https://www.4earthintelligence.com"
+      },
+      {
+        "text": "AXA",
+        "href": "https://www.axa.com"
+      },
+      {
+        "text": "DIE MOBILIAR",
+        "href": "https://www.mobiliar.ch"
+      },
+      {
+        "text": "FEDERAL OFFICE OF TOPOGRAPHY (SWISSTOPO)",
+        "href": "https://www.swisstopo.admin.ch/en"
+      },
+      {
+        "text": "SWISS FEDERAL DEPARTMENT OF FOREIGN AFFAIRS",
+        "href": "https://www.fdfa.admin.ch/en"
+      },
+      {
+        "text": "REPUBLIC AND CANTON OF GENEVA (SITG)",
+        "href": "https://www.ge.ch"
+      },
+      {
+        "text": "CANTON OF BERN",
+        "href": "https://www.be.ch"
+      },
+      {
+        "text": "CANTON OF VALAIS",
+        "href": "https://www.vs.ch"
+      },
+      {
+        "text": "GEONEON",
+        "href": "https://www.geoneon.com"
+      },
+      {
+        "text": "PEOPLE IN NEED",
+        "href": "https://www.peopleinneed.net"
+      },
+      {
+        "text": "4 EARTH INTELLIGENCE",
+        "href": "https://www.4earthintelligence.com"
+      },
+      {
+        "text": "Y COMBINATOR",
+        "href": "https://www.ycombinator.com"
+      },
+      {
+        "text": "THE RESIDENCY",
+        "href": "https://www.livetheresidency.com"
+      },
+      {
+        "text": "Insurance\nPhysical intelligence for every property decision.",
+        "href": "/#insurance"
+      },
+      {
+        "text": "Finance\nPhysical intelligence for every credit decision.",
+        "href": "/#finance"
+      },
+      {
+        "text": "Book Demo",
+        "href": "https://calendar.app.google/Wu8jpCqFdxYKs2Vp6"
+      },
+      {
+        "text": "Contact",
+        "href": "/contact"
+      },
+      {
+        "text": "AXA",
+        "href": "https://www.axa.com"
+      },
+      {
+        "text": "DIE MOBILIAR",
+        "href": "https://www.mobiliar.ch"
+      },
+      {
+        "text": "FEDERAL OFFICE OF TOPOGRAPHY (SWISSTOPO)",
+        "href": "https://www.swisstopo.admin.ch/en"
+      },
+      {
+        "text": "SWISS FEDERAL DEPARTMENT OF FOREIGN AFFAIRS",
+        "href": "https://www.fdfa.admin.ch/en"
+      },
+      {
+        "text": "REPUBLIC AND CANTON OF GENEVA (SITG)",
+        "href": "https://www.ge.ch"
+      },
+      {
+        "text": "CANTON OF BERN",
+        "href": "https://www.be.ch"
+      },
+      {
+        "text": "CANTON OF VALAIS",
+        "href": "https://www.vs.ch"
+      },
+      {
+        "text": "GEONEON",
+        "href": "https://www.geoneon.com"
+      },
+      {
+        "text": "PEOPLE IN NEED",
+        "href": "https://www.peopleinneed.net"
+      },
+      {
+        "text": "4 EARTH INTELLIGENCE",
+        "href": "https://www.4earthintelligence.com"
+      },
+      {
+        "text": "AXA",
+        "href": "https://www.axa.com"
+      },
+      {
+        "text": "DIE MOBILIAR",
+        "href": "https://www.mobiliar.ch"
+      },
+      {
+        "text": "FEDERAL OFFICE OF TOPOGRAPHY (SWISSTOPO)",
+        "href": "https://www.swisstopo.admin.ch/en"
+      },
+      {
+        "text": "SWISS FEDERAL DEPARTMENT OF FOREIGN AFFAIRS",
+        "href": "https://www.fdfa.admin.ch/en"
+      },
+      {
+        "text": "REPUBLIC AND CANTON OF GENEVA (SITG)",
+        "href": "https://www.ge.ch"
+      },
+      {
+        "text": "CANTON OF BERN",
+        "href": "https://www.be.ch"
+      },
+      {
+        "text": "CANTON OF VALAIS",
+        "href": "https://www.vs.ch"
+      },
+      {
+        "text": "GEONEON",
+        "href": "https://www.geoneon.com"
+      },
+      {
+        "text": "PEOPLE IN NEED",
+        "href": "https://www.peopleinneed.net"
+      },
+      {
+        "text": "4 EARTH INTELLIGENCE",
+        "href": "https://www.4earthintelligence.com"
+      },
+      {
+        "text": "Y COMBINATOR",
+        "href": "https://www.ycombinator.com"
+      },
+      {
+        "text": "THE RESIDENCY",
+        "href": "https://www.livetheresidency.com"
+      }
+    ],
+    "screenshot": "research\\yc-reference-screenshots\\ageospatial.png"
+  },
+  {
+    "batch": "Fall 2026",
+    "name": "Perceptual Labs",
+    "website": "https://www.perceptuallabs.com/",
+    "profile": "https://www.ycombinator.com/companies/perceptual-labs",
+    "description": "Building intelligence that can understand and rewrite itself",
+    "industry": "B2B",
+    "tags": [
+      "B2B",
+      "AI"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.perceptuallabs.com/",
+    "title": "Perceptual Labs — Intelligence that rewrites itself",
+    "h1": [
+      "Intelligence that\nrewrites itself."
+    ],
+    "navigation": [
+      "Mission\nCapabilities",
+      "Join waitlist\nMission\nCapabilities"
+    ],
+    "links": [
+      {
+        "text": "Skip to content",
+        "href": "#main"
+      },
+      {
+        "text": "Mission",
+        "href": "#mission"
+      },
+      {
+        "text": "Capabilities",
+        "href": "#capabilities"
+      },
+      {
+        "text": "COPYRIGHT © 2026 PERCEPTUAL LABS · ALL RIGHTS RESERVED",
+        "href": "/"
+      },
+      {
+        "text": "Mission",
+        "href": "#mission"
+      },
+      {
+        "text": "Capabilities",
+        "href": "#capabilities"
+      }
+    ],
+    "screenshot": "research\\yc-reference-screenshots\\perceptual-labs.png"
+  },
+  {
+    "batch": "Fall 2026",
+    "name": "The Company Company",
+    "website": "https://www.thecompany.company",
+    "profile": "https://www.ycombinator.com/companies/the-company-company",
+    "description": "The operating system for tech startups.",
+    "industry": "B2B",
+    "tags": [],
+    "status": 200,
+    "finalUrl": "https://www.thecompany.company/",
+    "title": "The Company Company",
+    "h1": [
+      "The AI that runs your business."
+    ],
+    "navigation": [
+      "Blog\nPricing\nCompany",
+      "The Company Company"
+    ],
+    "links": [
+      {
+        "text": "Skip to content",
+        "href": "#main"
+      },
+      {
+        "text": "Blog",
+        "href": "/blog"
+      },
+      {
+        "text": "Pricing",
+        "href": "/#pricing"
+      },
+      {
+        "text": "Sign in",
+        "href": "https://www.app.thecompany.company/sign-in"
+      },
+      {
+        "text": "Get started",
+        "href": "https://www.app.thecompany.company/sign-in"
+      },
+      {
+        "text": "Book a call",
+        "href": "https://cal.com/juliuslipp/tcc-demo"
+      },
+      {
+        "text": "Get started",
+        "href": "https://www.app.thecompany.company/sign-in"
+      },
+      {
+        "text": "Get Pro",
+        "href": "https://www.app.thecompany.company/sign-in"
+      },
+      {
+        "text": "Get Max",
+        "href": "https://www.app.thecompany.company/sign-in"
+      },
+      {
+        "text": "Get Ultra",
+        "href": "https://www.app.thecompany.company/sign-in"
+      },
+      {
+        "text": "Talk to us",
+        "href": "https://cal.com/juliuslipp/tcc-demo"
+      },
+      {
+        "text": "Get started",
+        "href": "https://www.app.thecompany.company/sign-in"
+      },
+      {
+        "text": "Blog",
+        "href": "/blog"
+      },
+      {
+        "text": "Changelog",
+        "href": "/changelog"
+      },
+      {
+        "text": "Download",
+        "href": "/download"
+      },
+      {
+        "text": "Careers",
+        "href": "/careers"
+      },
+      {
+        "text": "Book an intro",
+        "href": "https://cal.com/juliuslipp/tcc-demo"
+      },
+      {
+        "text": "Terms",
+        "href": "/legal/terms"
+      },
+      {
+        "text": "Privacy",
+        "href": "/legal/privacy"
+      },
+      {
+        "text": "X",
+        "href": "https://x.com/thecompanyai"
+      },
+      {
+        "text": "LinkedIn",
+        "href": "https://www.linkedin.com/company/the-company-company/"
+      },
+      {
+        "text": "GitHub",
+        "href": "https://github.com/the-company-company"
+      }
+    ],
+    "screenshot": "research\\yc-reference-screenshots\\the-company-company.png"
+  },
+  {
+    "batch": "Summer 2026",
+    "name": "Induction Labs",
+    "website": "https://inductionlabs.com",
+    "profile": "https://www.ycombinator.com/companies/induction-labs",
+    "description": "Building intellectually curious AI",
+    "industry": "B2B",
+    "tags": [
+      "Deep Learning",
+      "Hard Tech",
+      "AI"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.inductionlabs.com/",
+    "title": "Induction Labs — Towards intrinsic intelligence",
+    "h1": [
+      "AI with intellectual curiosity"
+    ],
+    "navigation": [
+      "news\nabout",
+      "LinkedIn\nX\nteam@inductionlabs.com"
+    ],
+    "links": [
+      {
+        "text": "news",
+        "href": "/news"
+      },
+      {
+        "text": "about",
+        "href": "/#about"
+      },
+      {
+        "text": "FrontierML: Measuring agent performance on challenging, end-to-end machine learning work",
+        "href": "https://frontierml.org/"
+      },
+      {
+        "text": "Oct 13, 2026",
+        "href": "https://frontierml.org/"
+      },
+      {
+        "text": "Code",
+        "href": "https://github.com/induction-labs/frontier-ml"
+      },
+      {
+        "text": "Intrinsically Curious Agents",
+        "href": "/news/intrinsic-discovery"
+      },
+      {
+        "text": "Aug 27, 2026",
+        "href": "/news/intrinsic-discovery"
+      },
+      {
+        "text": "Scaling Video Pretraining with Imagination Models",
+        "href": "/news/scaling-video-pretraining"
+      },
+      {
+        "text": "Jul 23, 2026",
+        "href": "/news/scaling-video-pretraining"
+      },
+      {
+        "text": "LinkedIn",
+        "href": "https://www.linkedin.com/company/induction-labs"
+      },
+      {
+        "text": "X",
+        "href": "https://x.com/induction_labs"
+      },
+      {
+        "text": "team@inductionlabs.com",
+        "href": "mailto:team@inductionlabs.com"
+      }
+    ],
+    "screenshot": "research\\yc-reference-screenshots\\induction-labs.png"
+  },
+  {
+    "batch": "Summer 2026",
+    "name": "Riften",
+    "website": "https://riften.ai",
+    "profile": "https://www.ycombinator.com/companies/riften",
+    "description": "Earned intelligence. An independent AI research lab.",
+    "industry": "B2B",
+    "tags": [
+      "Developer Tools",
+      "Reinforcement Learning",
+      "Infrastructure",
+      "AI"
+    ],
+    "status": 200,
+    "finalUrl": "https://riften.ai/",
+    "title": "Riften | Independent AI Research Lab",
+    "h1": [
+      "Earned intelligence."
+    ],
+    "navigation": [
+      "About\nResearch\nCareers\nDashboard "
+    ],
+    "links": [
+      {
+        "text": "Skip to content",
+        "href": "#main"
+      },
+      {
+        "text": "riften",
+        "href": "#"
+      },
+      {
+        "text": "About",
+        "href": "/about/"
+      },
+      {
+        "text": "Research",
+        "href": "/research/"
+      },
+      {
+        "text": "Careers",
+        "href": "/careers/"
+      },
+      {
+        "text": "Dashboard",
+        "href": "https://app.riften.ai/login"
+      },
+      {
+        "text": "Terms",
+        "href": "/terms/"
+      },
+      {
+        "text": "Privacy",
+        "href": "/privacy/"
+      }
+    ],
+    "screenshot": "research\\yc-reference-screenshots\\riften.png"
+  },
+  {
+    "batch": "Summer 2026",
+    "name": "Omanta",
+    "website": "https://omanta.com/",
+    "profile": "https://www.ycombinator.com/companies/omanta",
+    "description": "A research lab for one",
+    "industry": "Healthcare",
+    "tags": [
+      "Digital Health",
+      "Healthcare",
+      "Health & Wellness",
+      "Oncology",
+      "AI"
+    ],
+    "status": 200,
+    "finalUrl": "https://omanta.com/",
+    "title": "Omanta | A research lab for one.",
+    "h1": [
+      "A research lab\nFor One."
+    ],
+    "navigation": [
+      "Approach\nFor Clinicians\nLeadership\nBegin a conversation",
+      "Approach\nFor Clinicians\nLeadership\nBegin a conversation",
+      "Approach\nFor Clinicians\nLeadership\nBegin a conversation"
+    ],
+    "links": [
+      {
+        "text": "For Clinicians",
+        "href": "clinicians.html"
+      },
+      {
+        "text": "Leadership",
+        "href": "leadership.html"
+      },
+      {
+        "text": "Begin a conversation",
+        "href": "#begin-research"
+      },
+      {
+        "text": "Approach",
+        "href": "#approach"
+      },
+      {
+        "text": "For Clinicians",
+        "href": "clinicians.html"
+      },
+      {
+        "text": "Leadership",
+        "href": "leadership.html"
+      },
+      {
+        "text": "Begin a conversation",
+        "href": "#begin-research"
+      },
+      {
+        "text": "ranad@omanta.com",
+        "href": "mailto:ranad@omanta.com"
+      },
+      {
+        "text": "alfredo@omanta.com",
+        "href": "mailto:alfredo@omanta.com"
+      },
+      {
+        "text": "Approach",
+        "href": "#landing"
+      },
+      {
+        "text": "For Clinicians",
+        "href": "clinicians.html"
+      },
+      {
+        "text": "Leadership",
+        "href": "leadership.html"
+      },
+      {
+        "text": "Begin a conversation",
+        "href": "mailto:ranad@omanta.com,alfredo@omanta.com"
+      }
+    ],
+    "screenshot": "research\\yc-reference-screenshots\\omanta.png"
+  },
+  {
+    "batch": "Summer 2026",
+    "name": "Autoresearch, Inc.",
+    "website": "https://autoresearch.inc",
+    "profile": "https://www.ycombinator.com/companies/autoresearch-inc",
+    "description": "Autoresearch as a service: we solve your hardest measurable problems",
+    "industry": "B2B",
+    "tags": [
+      "Developer Tools",
+      "Machine Learning",
+      "Reinforcement Learning",
+      "Infrastructure",
+      "AI"
+    ],
+    "status": 200,
+    "finalUrl": "https://autoresearch.inc/",
+    "title": "Autoresearch, Inc.",
+    "h1": [
+      "Autoresearch, Inc."
+    ],
+    "navigation": [
+      "Blog\nAbout",
+      "founders@autoresearch.inc"
+    ],
+    "links": [
+      {
+        "text": "Skip to contact",
+        "href": "#contact"
+      },
+      {
+        "text": "Blog",
+        "href": "/blog"
+      },
+      {
+        "text": "About",
+        "href": "/about"
+      },
+      {
+        "text": "founders@autoresearch.inc",
+        "href": "mailto:founders@autoresearch.inc"
+      }
+    ],
+    "screenshot": "research\\yc-reference-screenshots\\autoresearch-inc.png"
+  },
+  {
+    "batch": "Summer 2026",
+    "name": "General Context Labs",
+    "website": "https://generalcontextlabs.com",
+    "profile": "https://www.ycombinator.com/companies/general-context-labs",
+    "description": "Building Products and Datasets for Frontier Models",
+    "industry": "Consumer",
+    "tags": [
+      "Gaming",
+      "AI"
+    ],
+    "status": 200,
+    "finalUrl": "https://generalcontextlabs.com/",
+    "title": "General Context Labs",
+    "h1": [
+      "Building datasets, evals, and products to advance models through real-world experience"
+    ],
+    "navigation": [
+      "Data\nPortal",
+      "Explore\nResearch\nPortal\nConnect\nGet in touch\nPrivacy\nSocials\nX\nLinkedIn"
+    ],
+    "links": [
+      {
+        "text": "Skip to content",
+        "href": "#main"
+      },
+      {
+        "text": "General Context Labs",
+        "href": "#top"
+      },
+      {
+        "text": "Data",
+        "href": "./data/"
+      },
+      {
+        "text": "Portal",
+        "href": "/portal"
+      },
+      {
+        "text": "Get in touch",
+        "href": "mailto:research@generalcontextlabs.com"
+      },
+      {
+        "text": "LongHorizonSWE",
+        "href": "./longhorizon/"
+      },
+      {
+        "text": "Explore the tasks",
+        "href": "./longhorizon/tasks/"
+      },
+      {
+        "text": "3JSBench",
+        "href": "./research/threejs/"
+      },
+      {
+        "text": "Explore the benchmark",
+        "href": "./research/threejs"
+      },
+      {
+        "text": "LongHorizonSWE",
+        "href": "./longhorizon/"
+      },
+      {
+        "text": "Explore the full results",
+        "href": "./longhorizon#leaderboard"
+      },
+      {
+        "text": "How the benchmark works",
+        "href": "./longhorizon#methodology"
+      },
+      {
+        "text": "Explore datasets",
+        "href": "./data/"
+      },
+      {
+        "text": "Request a sample",
+        "href": "mailto:research@generalcontextlabs.com?subject=Dataset%20sample"
+      },
+      {
+        "text": "Discuss an evaluation",
+        "href": "mailto:research@generalcontextlabs.com?subject=Evaluation%20partnership"
+      },
+      {
+        "text": "Discuss a partnership",
+        "href": "mailto:research@generalcontextlabs.com"
+      },
+      {
+        "text": "Research",
+        "href": "./research/"
+      },
+      {
+        "text": "Portal",
+        "href": "/portal"
+      },
+      {
+        "text": "Get in touch",
+        "href": "mailto:research@generalcontextlabs.com"
+      },
+      {
+        "text": "Privacy",
+        "href": "./privacy"
+      },
+      {
+        "text": "X",
+        "href": "https://x.com/generalctx"
+      },
+      {
+        "text": "LinkedIn",
+        "href": "https://www.linkedin.com/company/generalcontextlabs/"
+      }
+    ],
+    "screenshot": "research\\yc-reference-screenshots\\general-context-labs.png"
+  },
+  {
+    "batch": "Summer 2026",
+    "name": "Palette",
+    "website": "https://palettelabs.com/",
+    "profile": "https://www.ycombinator.com/companies/palette-2",
+    "description": "Generative models for the creative and physical worlds",
+    "industry": "B2B",
+    "tags": [
+      "Generative AI",
+      "Video",
+      "Manufacturing",
+      "AI"
+    ],
+    "status": 200,
+    "finalUrl": "https://palettelabs.com/",
+    "title": "Generative models for the creative and physical worlds | Palette",
+    "h1": [
+      "Models that \ncreate"
+    ],
+    "navigation": [
+      "Palette\nStudio\nFor You\nPricing\nCompany\nLog in / Sign up"
+    ],
+    "links": [
+      {
+        "text": "Palette",
+        "href": "/"
+      },
+      {
+        "text": "Studio",
+        "href": "/product"
+      },
+      {
+        "text": "For You",
+        "href": "/for#individuals"
+      },
+      {
+        "text": "Pricing",
+        "href": "/#pricing"
+      },
+      {
+        "text": "Company",
+        "href": "/#about"
+      },
+      {
+        "text": "Log in / Sign up",
+        "href": "https://studio.palettelabs.com/"
+      },
+      {
+        "text": "Log in / Sign up",
+        "href": "https://studio.palettelabs.com/"
+      },
+      {
+        "text": "Book a call",
+        "href": "https://calendly.com/serena-palettetechnology/30min"
+      },
+      {
+        "text": "Try now",
+        "href": "https://studio.palettelabs.com/"
+      },
+      {
+        "text": "Get a custom quote",
+        "href": "https://calendly.com/serena-palettetechnology/30min"
+      },
+      {
+        "text": "Overview",
+        "href": "/product"
+      },
+      {
+        "text": "Flow",
+        "href": "/product/flow"
+      },
+      {
+        "text": "Cut",
+        "href": "/product/cut"
+      },
+      {
+        "text": "Trace",
+        "href": "/product/trace"
+      },
+      {
+        "text": "Brush",
+        "href": "/product/brush"
+      },
+      {
+        "text": "API/MCP",
+        "href": "/product/api"
+      },
+      {
+        "text": "Individuals",
+        "href": "/for#individuals"
+      },
+      {
+        "text": "Developers",
+        "href": "/for#developers"
+      },
+      {
+        "text": "Startups",
+        "href": "/for#startups"
+      },
+      {
+        "text": "Enterprise",
+        "href": "/for#enterprise"
+      },
+      {
+        "text": "About us",
+        "href": "/#about"
+      },
+      {
+        "text": "Pricing",
+        "href": "/#pricing"
+      },
+      {
+        "text": "FAQ",
+        "href": "/#faq"
+      },
+      {
+        "text": "Contact",
+        "href": "mailto:founders@palettetechnology.com"
+      },
+      {
+        "text": "Security",
+        "href": "/security"
+      },
+      {
+        "text": "Subprocessors",
+        "href": "/subprocessors"
+      },
+      {
+        "text": "Privacy",
+        "href": "/privacy-policy"
+      },
+      {
+        "text": "Terms",
+        "href": "/terms-of-service"
+      },
+      {
+        "text": "DPA",
+        "href": "/dpa"
+      },
+      {
+        "text": "LinkedIn",
+        "href": "https://www.linkedin.com/company/palette-labs-1/"
+      },
+      {
+        "text": "Twitter",
+        "href": "https://x.com/trypalette_ai"
+      },
+      {
+        "text": "YouTube",
+        "href": "https://www.youtube.com/@palettelabs"
+      },
+      {
+        "text": "Email",
+        "href": "mailto:founders@palettetechnology.com"
+      }
+    ],
+    "screenshot": "research\\yc-reference-screenshots\\palette-2.png"
+  },
+  {
+    "batch": "Summer 2026",
+    "name": "Osseus",
+    "website": "https://osseus.ai/",
+    "profile": "https://www.ycombinator.com/companies/osseus",
+    "description": "Data research lab for aligned health and biological AI",
+    "industry": "B2B",
+    "tags": [
+      "B2B",
+      "Biotech",
+      "Healthcare",
+      "Data Engineering",
+      "AI"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.osseus.ai/",
+    "title": "Osseus: A biomedical data research lab",
+    "h1": [
+      "We are a biomedical data research lab."
+    ],
+    "navigation": [
+      "Blog\nJoin us\nGet in touch"
+    ],
+    "links": [
+      {
+        "text": "Skip to content",
+        "href": "#main"
+      },
+      {
+        "text": "Blog",
+        "href": "/blog"
+      },
+      {
+        "text": "Join us",
+        "href": "/join-us"
+      },
+      {
+        "text": "Get in touch",
+        "href": "/contact"
+      },
+      {
+        "text": "medical and biological evaluations, reinforcement learning environments and datasets",
+        "href": "/contact"
+      },
+      {
+        "text": "View all posts",
+        "href": "/blog"
+      },
+      {
+        "text": "4 MIN READ\n\nOur thesis\nREAD MORE",
+        "href": "/blog/our-thesis"
+      },
+      {
+        "text": "Collaborate with us",
+        "href": "/contact"
+      },
+      {
+        "text": "Join us",
+        "href": "/join-us"
+      },
+      {
+        "text": "hello@osseus.ai",
+        "href": "mailto:hello@osseus.ai?subject=Osseus%20enquiry"
+      },
+      {
+        "text": "Join us",
+        "href": "/join-us"
+      },
+      {
+        "text": "LinkedIn",
+        "href": "https://www.linkedin.com/company/osseus-intelligence"
+      },
+      {
+        "text": "X",
+        "href": "https://x.com/osseusinc"
+      }
+    ],
+    "screenshot": "research\\yc-reference-screenshots\\osseus.png"
+  },
+  {
+    "batch": "Summer 2026",
+    "name": "Context.dev",
+    "website": "https://context.dev",
+    "profile": "https://www.ycombinator.com/companies/contextdev",
+    "description": "Web data API for agents",
+    "industry": "B2B",
+    "tags": [
+      "B2B",
+      "AI",
+      "APIs"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.context.dev/",
+    "title": "Context.dev: Web Scraping API for AI Agents (Scrape, Search, Crawl)",
+    "h1": [
+      "Search & scrape infrastructure for AI products and agents"
+    ],
+    "navigation": [
+      "Products\nUse Cases\nEnterprise\nPricing\nDocs\nScrape anything\nScrape any URL with a 99.96% success rate.\nExplore Scrape anything\nWeb search\nSearch the live web for AI agents and LLM apps.\nPeople search\nFind people by role, company, and location.\nCompany search\nFind companies by industry, size, and location.\nMap domains\nDiscover URLs across a website before you scrape.\nCreate monitors\nWatch the web for changes and receive updates.\nRun batches\nScrape thousands of URLs or crawl entire websites.\nAnswers from the web\nResearch questions, structured answers, and sources.\nRetrieve brand data\nCompany profile and the website’s design system.\nBuild with\nAPI docs\nSDKs\nCLI\nMCP\nCrawl the web\nMonitor everything\nFeed RAG pipelines\nGround AI agents\nResearch agents\nAutomatic personalization\nAll use cases\ncrawl depth\n3\nthe scope you set\n\nCrawl the web\n\nEvery page of a site as clean Markdown.\nSiteGPT moved its crawling off Firecrawl in under a day.\n\nExplore",
+      "Product\n\nScrape anything\nWeb search\nMap domains\nRun batches\nAnswers from the web\nCreate monitors\nRetrieve brand data\nPricing\n\nDevelopers\n\nDocumentation\nPlayground\nIntegrations & SDKs\nMCP Server\nCLI\nChangelog\n\nResources\n\nBlog\nBenchmarks\nGuides\nPrompt Library\nCustomers\nUse Cases\nCompare Alternatives\nFree Tools\nGlossary\nHTTP Error Codes\nStartups & nonprofits\nDatasets\n\nCompany\n\nContact\nEnterprise\nAffiliates\nBrand & Press Kit\nTrust Center\nRequest Brand Update\nCookie preferences",
+      "Terms\nDPA\nPrivacy"
+    ],
+    "links": [
+      {
+        "text": "Introducing web search monitors",
+        "href": "https://www.context.dev/blog/introducing-web-search-monitors"
+      },
+      {
+        "text": "Context.dev",
+        "href": "/"
+      },
+      {
+        "text": "Enterprise",
+        "href": "/enterprise"
+      },
+      {
+        "text": "Pricing",
+        "href": "/pricing"
+      },
+      {
+        "text": "Docs",
+        "href": "https://docs.context.dev"
+      },
+      {
+        "text": "Scrape anything\nScrape any URL with a 99.96% success rate.\nExplore Scrape anything",
+        "href": "/web-scraping-api"
+      },
+      {
+        "text": "Web search\nSearch the live web for AI agents and LLM apps.",
+        "href": "/search-api"
+      },
+      {
+        "text": "People search\nFind people by role, company, and location.",
+        "href": "/people-search-api"
+      },
+      {
+        "text": "Company search\nFind companies by industry, size, and location.",
+        "href": "/company-search-api"
+      },
+      {
+        "text": "Map domains\nDiscover URLs across a website before you scrape.",
+        "href": "/map-api"
+      },
+      {
+        "text": "Create monitors\nWatch the web for changes and receive updates.",
+        "href": "/monitors-api"
+      },
+      {
+        "text": "Run batches\nScrape thousands of URLs or crawl entire websites.",
+        "href": "/batches-api"
+      },
+      {
+        "text": "Answers from the web\nResearch questions, structured answers, and sources.",
+        "href": "/answers-api"
+      },
+      {
+        "text": "Retrieve brand data\nCompany profile and the website’s design system.",
+        "href": "/brand-api"
+      },
+      {
+        "text": "API docs",
+        "href": "https://docs.context.dev"
+      },
+      {
+        "text": "SDKs",
+        "href": "/integrations"
+      },
+      {
+        "text": "CLI",
+        "href": "/cli"
+      },
+      {
+        "text": "MCP",
+        "href": "/mcp"
+      },
+      {
+        "text": "Crawl the web",
+        "href": "/use-cases/web-crawling"
+      },
+      {
+        "text": "Monitor everything",
+        "href": "/use-cases/web-monitoring"
+      },
+      {
+        "text": "Feed RAG pipelines",
+        "href": "/use-cases/rag-pipeline"
+      },
+      {
+        "text": "Ground AI agents",
+        "href": "/use-cases/ai-grounding"
+      },
+      {
+        "text": "Research agents",
+        "href": "/use-cases/research-agents"
+      },
+      {
+        "text": "Automatic personalization",
+        "href": "/use-cases/personalization"
+      },
+      {
+        "text": "All use cases",
+        "href": "/use-cases"
+      },
+      {
+        "text": "Explore",
+        "href": "/use-cases/web-crawling"
+      },
+      {
+        "text": "Book demo",
+        "href": "https://cal.com/context-dev/30min?overlayCalendar=true&duration=20"
+      },
+      {
+        "text": "Start for free",
+        "href": "/signup"
+      },
+      {
+        "text": "We raised a\n$9M seed\nled by",
+        "href": "/blog/context-dev-raises-9m-seed-led-by-general-catalyst"
+      },
+      {
+        "text": "Start for free",
+        "href": "/signup"
+      },
+      {
+        "text": "Explore\nSearch",
+        "href": "/search"
+      },
+      {
+        "text": "Explore\nScrape",
+        "href": "/web-scraping-api"
+      },
+      {
+        "text": "Explore\nResearch",
+        "href": "/answers-api"
+      },
+      {
+        "text": "Explore\nMonitor",
+        "href": "/monitors"
+      },
+      {
+        "text": "Crawl",
+        "href": "/data/crawl-website-api"
+      },
+      {
+        "text": "Map URLs",
+        "href": "/map"
+      },
+      {
+        "text": "Batches",
+        "href": "/batches"
+      },
+      {
+        "text": "HTML scraping",
+        "href": "/data/web-scrape-html-api"
+      },
+      {
+        "text": "Images",
+        "href": "/data/web-scrape-images-api"
+      },
+      {
+        "text": "Screenshots",
+        "href": "/data/screenshot-api"
+      },
+      {
+        "text": "Brand data",
+        "href": "/data/brand-data"
+      },
+      {
+        "text": "Logos",
+        "href": "/data/logo-api"
+      },
+      {
+        "text": "Brand colors",
+        "href": "/data/company-colors-api"
+      },
+      {
+        "text": "Fonts",
+        "href": "/data/font-api"
+      },
+      {
+        "text": "Style guides",
+        "href": "/data/company-styleguide-api"
+      },
+      {
+        "text": "Crawl",
+        "href": "/data/crawl-website-api"
+      },
+      {
+        "text": "Map URLs",
+        "href": "/map"
+      },
+      {
+        "text": "Batches",
+        "href": "/batches"
+      },
+      {
+        "text": "HTML scraping",
+        "href": "/data/web-scrape-html-api"
+      },
+      {
+        "text": "Images",
+        "href": "/data/web-scrape-images-api"
+      },
+      {
+        "text": "Screenshots",
+        "href": "/data/screenshot-api"
+      },
+      {
+        "text": "Brand data",
+        "href": "/data/brand-data"
+      },
+      {
+        "text": "Logos",
+        "href": "/data/logo-api"
+      },
+      {
+        "text": "Brand colors",
+        "href": "/data/company-colors-api"
+      },
+      {
+        "text": "Fonts",
+        "href": "/data/font-api"
+      },
+      {
+        "text": "Style guides",
+        "href": "/data/company-styleguide-api"
+      },
+      {
+        "text": "Visit trust center",
+        "href": "https://trust.context.dev/"
+      },
+      {
+        "text": "View compliance",
+        "href": "https://trust.context.dev/"
+      },
+      {
+        "text": "How policies work",
+        "href": "/web-access-policies"
+      },
+      {
+        "text": "How ZDR works",
+        "href": "/zero-data-retention"
+      }
+    ],
+    "screenshot": "research\\yc-reference-screenshots\\contextdev.png"
+  },
+  {
+    "batch": "Summer 2026",
+    "name": "Tenor",
+    "website": "https://heytenor.com/",
+    "profile": "https://www.ycombinator.com/companies/tenor",
+    "description": "Infrastructure for building and scaling AI-native businesses.",
+    "industry": "B2B",
+    "tags": [
+      "B2B",
+      "Automation",
+      "AI"
+    ],
+    "status": 200,
+    "finalUrl": "https://heytenor.com/",
+    "title": "Tenor",
+    "h1": [
+      "The scale of a company can now be engineered."
+    ],
+    "navigation": [
+      "CAREERS\nCONTACT",
+      "PRIVACY\nTERMS"
+    ],
+    "links": [
+      {
+        "text": "Skip to content",
+        "href": "#main"
+      },
+      {
+        "text": "CAREERS",
+        "href": "https://www.heytenor.com/careers/"
+      },
+      {
+        "text": "CONTACT",
+        "href": "https://www.heytenor.com/support/"
+      },
+      {
+        "text": "PRIVACY",
+        "href": "https://www.heytenor.com/privacy/"
+      },
+      {
+        "text": "TERMS",
+        "href": "https://www.heytenor.com/terms/"
+      }
+    ],
+    "screenshot": "research\\yc-reference-screenshots\\tenor.png"
+  }
+]

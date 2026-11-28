@@ -1,0 +1,145 @@
+[
+  {
+    "url": "https://munito.ai/inference",
+    "status": 200,
+    "title": "EU open-model inference API · Munito AI",
+    "h1": [
+      "Open-model inference, run for you."
+    ],
+    "h2": [
+      "Keep the SDK you already use.",
+      "Choose the model, not the vendor.",
+      "Pin the region, and prove it.",
+      "Take the capacity you need.",
+      "Run it inside your own perimeter.",
+      "Name the model your work needs.",
+      "Security at every layer.",
+      "Common questions"
+    ]
+  },
+  {
+    "url": "https://munito.ai/solutions/document-ai",
+    "status": 200,
+    "title": "Document AI billed per page, in the EU · Munito AI",
+    "h1": [
+      "Document AI billed per page, in the EU"
+    ],
+    "h2": [
+      "A page is a page, and that is how we bill it",
+      "What it costs",
+      "From a scan to a row in your database",
+      "Documents are the sensitive kind of data",
+      "Size the job before you commit",
+      "What we do not do",
+      "Start",
+      "Common questions"
+    ]
+  },
+  {
+    "url": "https://www.lucebox.com/platform",
+    "status": 200,
+    "title": "Set it up in a browser, run it from your laptop | Lucebox",
+    "h1": [
+      "Set it up in a browser."
+    ],
+    "h2": [
+      "A laptop or a phone.",
+      "Lucebox, headless.",
+      "First run",
+      "Plug it in and turn it on.",
+      "Pair it from lucebox.com/setup.",
+      "Choose a Wi-Fi network.",
+      "Name it and set the administrator.",
+      "Add it to your tailnet, now or later.",
+      "Use it away from home.",
+      "Daily use",
+      "Start with a read-only check.",
+      "Pick a model and install it.",
+      "Start the model and test the API.",
+      "Connect your laptop apps once.",
+      "Usage by app and by model.",
+      "What to try, and who to ask."
+    ]
+  },
+  {
+    "url": "https://riften.ai/about/",
+    "status": 200,
+    "title": "About Riften | Independent AI Research Lab",
+    "h1": [
+      "Research,\nput to work."
+    ],
+    "h2": []
+  },
+  {
+    "url": "https://www.lucebox.com/hardware",
+    "status": 200,
+    "title": "Hardware specs: Ryzen AI MAX+ PRO 495 and R9700 | Lucebox",
+    "h1": [
+      "Full specifications"
+    ],
+    "h2": [
+      "AMD Ryzen AI MAX+ PRO 495 with up to 192 GB of unified memory",
+      "AMD Radeon AI PRO R9700",
+      "Extruded aluminium chassis, anodized black",
+      "Cluster kit, 2× 100 GbE per machine.",
+      "Air in at the side, heat out the back",
+      "The rest of the machine."
+    ]
+  },
+  {
+    "url": "https://riften.ai/research/",
+    "status": 200,
+    "title": "Research | Riften",
+    "h1": [
+      "Research"
+    ],
+    "h2": []
+  },
+  {
+    "url": "https://omanta.com/clinicians.html",
+    "status": 200,
+    "title": "Omanta | For Clinicians",
+    "h1": [
+      "You lead the care. We carry the science."
+    ],
+    "h2": [
+      "You know the patient. We widen the field of view.",
+      "Let’s begin the collaboration."
+    ]
+  },
+  {
+    "url": "https://omanta.com/leadership.html",
+    "status": 200,
+    "title": "Omanta | Meet the founders",
+    "h1": [
+      "Meet the\nfounders."
+    ],
+    "h2": [
+      "Alfredo Gonzalez, PhD",
+      "Ranad Humeidi, PhD"
+    ]
+  },
+  {
+    "url": "https://inductionlabs.com/news/intrinsic-discovery",
+    "status": 200,
+    "title": "Intrinsically Curious Agents — Induction Labs",
+    "h1": [
+      "Intrinsically Curious Agents"
+    ],
+    "h2": [
+      "Learning from an environment",
+      "Discovering novel states",
+      "Exploring the terminal",
+      "Looking ahead"
+    ]
+  },
+  {
+    "url": "https://inductionlabs.com/news",
+    "status": 200,
+    "title": "News — Induction Labs",
+    "h1": [
+      "News"
+    ],
+    "h2": []
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "retrieved": "2026-11-20",
+  "scope": "All 2026 batches plus the newer 2027 labels already listed in the public directory",
+  "batches": [
+    {
+      "batch": "Summer 2027",
+      "companies": 1,
+      "websites": 1
+    },
+    {
+      "batch": "Winter 2027",
+      "companies": 18,
+      "websites": 17
+    },
+    {
+      "batch": "Fall 2026",
+      "companies": 238,
+      "websites": 238
+    },
+    {
+      "batch": "Summer 2026",
+      "companies": 226,
+      "websites": 226
+    },
+    {
+      "batch": "Spring 2026",
+      "companies": 193,
+      "websites": 193
+    },
+    {
+      "batch": "Winter 2026",
+      "companies": 198,
+      "websites": 197
+    }
+  ],
+  "companyListings": 874,
+  "listedWebsites": 872,
+  "successfulHomepageResponses": 861,
+  "nonSuccessfulHttpResponses": 7,
+  "requestFailures": 4,
+  "visuallyReviewedHomepages": 24,
+  "secondaryPagesRead": 10
+}

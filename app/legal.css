@@ -1,0 +1,111 @@
+.legal-page {
+  padding-block: calc(var(--header-space) + 3rem) 4rem;
+}
+.legal-page h1 {
+  margin-top: 1rem;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+}
+.legal-date {
+  margin-top: 1rem;
+  color: var(--muted-foreground);
+  font-size: 0.875rem;
+}
+.legal-description {
+  max-width: 48rem;
+  margin-top: 1rem;
+  color: var(--muted-foreground);
+  line-height: 1.75;
+}
+.legal-contents {
+  margin-bottom: 2.5rem;
+  padding: 1.25rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-panel);
+}
+.legal-contents summary {
+  cursor: pointer;
+  font-weight: 500;
+}
+.legal-contents ol {
+  margin: 1rem 0 0 1.25rem;
+  list-style: decimal;
+  color: var(--muted-foreground);
+}
+.legal-contents li + li {
+  margin-top: 0.65rem;
+}
+.legal-prose section {
+  scroll-margin-top: calc(var(--header-space) + 2rem);
+}
+.legal-draft {
+  max-width: 52rem;
+  margin-top: 1.5rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-panel);
+  background: var(--secondary);
+  font-size: 0.9375rem;
+  line-height: 1.7;
+}
+.legal-layout {
+  display: grid;
+  grid-template-columns: 14rem minmax(0, 44rem);
+  gap: 4rem;
+  margin-top: 3rem;
+}
+.legal-layout nav {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+.legal-layout nav a {
+  padding-block: 0.5rem;
+  color: var(--muted-foreground);
+  font-size: 0.875rem;
+}
+.legal-layout nav a[aria-current="page"] {
+  color: var(--brand);
+}
+.legal-layout a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.legal-prose section + section {
+  margin-top: 2rem;
+}
+.legal-prose h2 {
+  font-size: 1.5rem;
+  line-height: 1.35;
+}
+.legal-prose section p {
+  margin-top: 1rem;
+  color: var(--muted-foreground);
+  font-size: 1rem;
+  line-height: 1.85;
+}
+.legal-contact {
+  margin-top: 2rem;
+  border-top: 1px solid var(--border);
+  padding-top: 1.5rem;
+  line-height: 1.7;
+}
+.legal-contact a {
+  color: var(--brand);
+}
+@media (max-width: 767px) {
+  .legal-layout {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    margin-top: 2rem;
+  }
+  .legal-layout nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 0.25rem 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--border);
+  }
+}
